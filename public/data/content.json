@@ -1,95 +1,94 @@
 {
-  "generatedAt": "2026-11-28T12:40:07.061Z",
+  "generatedAt": "2026-11-29T12:54:57.167Z",
   "dailyPractice": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "words": [
       {
-        "id": "dobrze",
-        "polish": "dobrze",
-        "aiStatus": "complete",
-        "translationRu": "хорошо",
-        "synonym": "świetnie",
-        "example": "Wszystko poszło dobrze.",
+        "id": "opinia-ona",
+        "polish": "opinia - ona",
+        "aiStatus": "partial",
+        "translationRu": "мнение (она, грам. род)",
+        "synonym": "zdanie",
+        "example": "Jego opinia zawsze się liczy.",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "dmie",
-        "polish": "dmie",
+        "id": "szacunek",
+        "polish": "szacunek",
         "aiStatus": "complete",
-        "translationRu": "дует (от dąć)",
-        "synonym": "wieje",
-        "example": "Wiatr dmie z północy.",
+        "translationRu": "уважение",
+        "synonym": "respekt",
+        "example": "Mam wielki szacunek dla nauczycieli.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "dojsc-do-wniosku",
-        "polish": "dojść do wniosku",
+        "id": "dac",
+        "polish": "dąć",
         "aiStatus": "complete",
-        "translationRu": "прийти к выводу",
-        "synonym": "uznać",
-        "example": "Doszedłem do wniosku, że mam rację.",
+        "translationRu": "дуть",
+        "synonym": "wiać",
+        "example": "Wiatr zaczął dąć coraz silniej.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "zobaczyc",
-        "polish": "zobaczyć",
+        "id": "ksztalt",
+        "polish": "ksztalt",
+        "aiStatus": "partial",
+        "translationRu": "форма (опечатка от kształt)",
+        "synonym": "forma",
+        "example": "Ten stół ma nietypowy kształt.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "wspierac-2",
+        "polish": "wspierać",
         "aiStatus": "complete",
-        "translationRu": "увидеть",
-        "synonym": "ujrzeć",
-        "example": "Chcę zobaczyć ten film.",
+        "translationRu": "поддерживать",
+        "synonym": "pomagać",
+        "example": "Rodzice mnie wspierają.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "obrazic",
+        "polish": "obrazić",
+        "aiStatus": "complete",
+        "translationRu": "оскорбить, обидеть",
+        "synonym": "urazić",
+        "example": "Nie chciałem cię obrazić tym żartem.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "kwestia-tego-ze",
+        "polish": "kwestia tego///że",
+        "aiStatus": "partial",
+        "translationRu": "вопрос в том, что...",
+        "example": "To kwestia tego, że nie mamy czasu.",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "na-ile",
+        "polish": "na ile",
+        "aiStatus": "complete",
+        "translationRu": "насколько",
+        "synonym": "w jakim stopniu",
+        "example": "Nie wiem, na ile to jest prawda.",
         "firstSeenAt": "2026-08-22"
       },
       {
-        "id": "zwierzchnik",
-        "polish": "zwierzchnik",
+        "id": "ksztalt-2",
+        "polish": "kształt",
         "aiStatus": "complete",
-        "translationRu": "начальник, руководитель",
-        "synonym": "przełożony",
-        "example": "Mój zwierzchnik pochwalił mnie za dobrze wykonaną pracę.",
-        "firstSeenAt": "2026-09-09"
-      },
-      {
-        "id": "git",
-        "polish": "git",
-        "aiStatus": "complete",
-        "synonym": "j/p",
-        "translationRu": "классно, ок (сленг)",
-        "example": "Wszystko git, nie martw się.",
+        "synonym": "forma",
+        "translationRu": "форма",
+        "example": "To pudełko ma kształt sześcianu.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "pojechalismy",
-        "polish": "pojechAliśmy",
+        "id": "motyl",
+        "polish": "motyl",
         "aiStatus": "complete",
-        "translationRu": "мы поехали",
-        "synonym": "wyruszyliśmy",
-        "example": "Pojechaliśmy nad morze na wakacje.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "pojsc-z-torbami",
-        "polish": "pójść z torbami",
-        "aiStatus": "complete",
-        "synonym": "stracić wszystko",
-        "example": "Prowadzić firmę źle i szybko pójść z torbami",
-        "translationRu": "разориться (идиома, букв. 'уйти с сумками')",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "lot-z",
-        "polish": "lot z",
-        "aiStatus": "partial",
-        "translationRu": "рейс из (фрагмент)",
-        "example": "Lot z Warszawy do Londynu trwa dwie godziny.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "natrzec",
-        "polish": "natrzeć",
-        "aiStatus": "partial",
-        "translationRu": "натереть (например, кожу кремом)",
-        "synonym": "posmarować",
-        "example": "Trzeba natrzeć skórę kremem przed wyjściem na słońce.",
+        "translationRu": "бабочка",
+        "example": "Motyl usiadł na kolorowym kwiatku.",
         "firstSeenAt": "2026-08-22"
       }
     ],
