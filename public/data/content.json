@@ -1,95 +1,95 @@
 {
-  "generatedAt": "2026-11-29T12:54:57.167Z",
+  "generatedAt": "2026-11-30T14:52:00.453Z",
   "dailyPractice": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "words": [
       {
-        "id": "opinia-ona",
-        "polish": "opinia - ona",
-        "aiStatus": "partial",
-        "translationRu": "мнение (она, грам. род)",
-        "synonym": "zdanie",
-        "example": "Jego opinia zawsze się liczy.",
+        "id": "podobne",
+        "polish": "podobne",
+        "aiStatus": "complete",
+        "translationRu": "похожие",
+        "synonym": "zbliżone",
+        "example": "Mamy podobne zainteresowania.",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "szacunek",
-        "polish": "szacunek",
+        "id": "wracac",
+        "polish": "wracać",
         "aiStatus": "complete",
-        "translationRu": "уважение",
-        "synonym": "respekt",
-        "example": "Mam wielki szacunek dla nauczycieli.",
+        "translationRu": "возвращаться",
+        "synonym": "powracać",
+        "example": "Wracam do domu o szóstej.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "dac",
-        "polish": "dąć",
+        "id": "oszust",
+        "polish": "oszust",
         "aiStatus": "complete",
-        "translationRu": "дуть",
-        "synonym": "wiać",
-        "example": "Wiatr zaczął dąć coraz silniej.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "ksztalt",
-        "polish": "ksztalt",
-        "aiStatus": "partial",
-        "translationRu": "форма (опечатка от kształt)",
-        "synonym": "forma",
-        "example": "Ten stół ma nietypowy kształt.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "wspierac-2",
-        "polish": "wspierać",
-        "aiStatus": "complete",
-        "translationRu": "поддерживать",
-        "synonym": "pomagać",
-        "example": "Rodzice mnie wspierają.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "obrazic",
-        "polish": "obrazić",
-        "aiStatus": "complete",
-        "translationRu": "оскорбить, обидеть",
-        "synonym": "urazić",
-        "example": "Nie chciałem cię obrazić tym żartem.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "kwestia-tego-ze",
-        "polish": "kwestia tego///że",
-        "aiStatus": "partial",
-        "translationRu": "вопрос в том, что...",
-        "example": "To kwestia tego, że nie mamy czasu.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "na-ile",
-        "polish": "na ile",
-        "aiStatus": "complete",
-        "translationRu": "насколько",
-        "synonym": "w jakim stopniu",
-        "example": "Nie wiem, na ile to jest prawda.",
+        "translationRu": "обманщик, мошенник",
+        "synonym": "kanciarz",
+        "example": "Uważaj, on jest znanym oszustem.",
         "firstSeenAt": "2026-08-22"
       },
       {
-        "id": "ksztalt-2",
-        "polish": "kształt",
+        "id": "przeprowadzalismy",
+        "polish": "przeprowadzaliśmy",
         "aiStatus": "complete",
-        "synonym": "forma",
-        "translationRu": "форма",
-        "example": "To pudełko ma kształt sześcianu.",
+        "translationRu": "мы проводили (исследование, разговор) — несоверш.",
+        "synonym": "prowadziliśmy",
+        "example": "Przeprowadzaliśmy wywiady z klientami przez cały tydzień.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "zezwolenie",
+        "polish": "zezwolenie",
+        "aiStatus": "complete",
+        "translationRu": "разрешение",
+        "synonym": "pozwolenie",
+        "example": "Potrzebuję zezwolenia na budowę.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "motyl",
-        "polish": "motyl",
+        "id": "stopien-stopni",
+        "polish": "stopień/ stopni",
         "aiStatus": "complete",
-        "translationRu": "бабочка",
-        "example": "Motyl usiadł na kolorowym kwiatku.",
+        "translationRu": "степень, градус / градусов (род. мн.)",
+        "synonym": "poziom",
+        "example": "Dziś jest dziesięć stopni.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "nie-wszystkie-pary-a-nie-nie-wszyscy-pary",
+        "polish": "nie wszystkie pary ( a nie, nie wszyscy pary )",
+        "aiStatus": "complete",
+        "translationRu": "не все пары (а не 'nie wszyscy pary' — 'wszyscy' используется для людей м.р., а 'pary' требует 'wszystkie')",
+        "example": "Nie wszystkie pary decydują się na dzieci.",
         "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "10-razy-nie-raz",
+        "polish": "10 razy (nie raz)",
+        "aiStatus": "complete",
+        "translationRu": "10 раз (после числительных больше одного — форма 'razy', а не 'raz')",
+        "example": "Powtórzyłem to ćwiczenie dziesięć razy.",
+        "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "unikatiwy",
+        "polish": "unikatiwy",
+        "aiStatus": "partial",
+        "translationRu": "уникальный (опечатка: unikatowy)",
+        "synonym": "niepowtarzalny",
+        "example": "To bardzo unikatowy przedmiot.",
+        "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "wyrarzenie",
+        "polish": "wyrarzenie",
+        "aiStatus": "complete",
+        "translationRu": "выражение (опечатка от wyrażenie)",
+        "synonym": "zwrot",
+        "example": "To dziwne wyrażenie w języku polskim.",
+        "firstSeenAt": "2026-07-17"
       }
     ],
     "grammarRule": {
