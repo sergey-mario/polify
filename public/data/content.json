@@ -1,96 +1,95 @@
 {
-  "generatedAt": "2026-12-04T04:56:57.922Z",
+  "generatedAt": "2026-12-05T12:53:35.178Z",
   "dailyPractice": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "words": [
       {
-        "id": "bardzo-mi-przykro-2",
-        "polish": "bardzo mi przykro",
-        "aiStatus": "complete",
-        "translationRu": "мне очень жаль",
-        "synonym": "przepraszam",
-        "example": "Bardzo mi przykro z powodu twojej straty.",
+        "id": "objawy-objawa",
+        "polish": "objawy/objawa",
+        "aiStatus": "partial",
+        "translationRu": "симптомы (форма objawa нестандарт., обычно objaw)",
+        "synonym": "symptomy",
+        "example": "Objawy grypy to gorączka i kaszel.",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "otoczenie",
-        "polish": "otoczenie",
+        "id": "on-ona-musi",
+        "polish": "on / ona musi",
         "aiStatus": "complete",
-        "translationRu": "окружение, среда",
-        "synonym": "środowisko",
-        "example": "Dzieci uczą się przez obserwację otoczenia.",
+        "translationRu": "он / она должен / должна",
+        "example": "On musi iść do pracy.",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "przytulnie",
+        "polish": "przytulnie",
+        "aiStatus": "complete",
+        "translationRu": "уютно",
+        "synonym": "swojsko",
+        "example": "W tym pokoju jest przytulnie.",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "nieunikniona",
+        "polish": "nieunikniona",
+        "aiStatus": "complete",
+        "translationRu": "неизбежная (ж.р.)",
+        "synonym": "niemożliwa do uniknięcia",
+        "example": "Ta rozmowa była nieunikniona.",
         "firstSeenAt": "2026-08-22"
       },
       {
-        "id": "grupa-badawcza",
-        "polish": "grupa badawcza",
+        "id": "zaleta",
+        "polish": "zaleta",
         "aiStatus": "complete",
-        "translationRu": "исследовательская группа",
-        "synonym": "zespół naukowy",
-        "example": "Grupa badawcza opublikowała wyniki eksperymentu.",
+        "translationRu": "достоинство, преимущество",
+        "synonym": "plus",
+        "example": "Największą zaletą tego mieszkania jest lokalizacja.",
+        "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "rusek",
+        "polish": "Rusek",
+        "aiStatus": "complete",
+        "translationRu": "разговорное прозвище русского",
+        "synonym": "Ruski",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "od-czasu-do-czasu",
-        "polish": "od czasu do czasu",
+        "id": "krok-etap-poziom",
+        "polish": "krok - etap - poziom",
         "aiStatus": "complete",
-        "translationRu": "время от времени",
-        "synonym": "sporadycznie",
-        "example": "Od czasu do czasu chodzimy do kina.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "co-roku",
-        "polish": "co roku",
-        "aiStatus": "complete",
-        "translationRu": "каждый год",
-        "synonym": "corocznie",
-        "example": "Co roku jeździmy nad morze.",
+        "translationRu": "шаг — этап — уровень",
+        "synonym": "etap",
+        "example": "To pierwszy etap dużego projektu.",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "umarl",
-        "polish": "umarł",
+        "id": "oszczednosci",
+        "polish": "oszczędności",
         "aiStatus": "complete",
-        "translationRu": "умер",
-        "synonym": "zmarł",
-        "example": "Jego dziadek umarł w zeszłym roku.",
-        "firstSeenAt": "2026-07-17"
+        "translationRu": "сбережения",
+        "synonym": "odłożone pieniądze",
+        "example": "Mam trochę oszczędności na koncie.",
+        "firstSeenAt": "2026-08-22"
       },
       {
-        "id": "cofnac-sie-w-czasie-2",
-        "polish": "cofnąć się w czasie",
+        "id": "wyswietlenie",
+        "polish": "wyświetlenie",
         "aiStatus": "complete",
-        "synonym": "przenieść się w czasie",
-        "translationRu": "вернуться во времени",
-        "example": "Gdybym mógł cofnąć się w czasie, zrobiłbym to inaczej.",
+        "translationRu": "просмотр, отображение",
+        "synonym": "odsłona",
+        "example": "Film ma milion wyświetleń.",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "uderzyc",
-        "polish": "uderzyć",
+        "id": "trudno",
+        "polish": "trudno",
         "aiStatus": "complete",
-        "synonym": "najechać na",
-        "example": "uderzyć w kogoś",
-        "translationRu": "ударить",
+        "translationRu": "трудно, тяжело",
+        "synonym": "ciężko",
+        "example": "Trudno mi to zrozumieć.",
         "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "otwarte-kraje",
-        "polish": "otwarte kraje",
-        "aiStatus": "complete",
-        "translationRu": "открытые страны",
-        "example": "Szwecja to jeden z bardziej otwartych krajów.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "ogolnie-mowiac",
-        "polish": "ogólnie mówiąc",
-        "aiStatus": "complete",
-        "translationRu": "вообще говоря",
-        "synonym": "generalnie",
-        "example": "Ogólnie mówiąc, jestem zadowolony.",
-        "firstSeenAt": "2026-07-17"
       }
     ],
     "grammarRule": {
