@@ -1,95 +1,97 @@
 {
-  "generatedAt": "2026-12-05T12:53:35.178Z",
+  "generatedAt": "2026-12-06T12:51:01.742Z",
   "dailyPractice": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "words": [
       {
-        "id": "objawy-objawa",
-        "polish": "objawy/objawa",
-        "aiStatus": "partial",
-        "translationRu": "симптомы (форма objawa нестандарт., обычно objaw)",
-        "synonym": "symptomy",
-        "example": "Objawy grypy to gorączka i kaszel.",
+        "id": "zlapac-2",
+        "polish": "złapać",
+        "aiStatus": "complete",
+        "translationRu": "поймать, схватить",
+        "synonym": "schwytać",
+        "example": "Złapał piłkę w locie.",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "on-ona-musi",
-        "polish": "on / ona musi",
+        "id": "spotkac-sie",
+        "polish": "spotkać się",
         "aiStatus": "complete",
-        "translationRu": "он / она должен / должна",
-        "example": "On musi iść do pracy.",
+        "translationRu": "встретиться",
+        "synonym": "zobaczyć się",
+        "example": "Spotkajmy się jutro.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "wstydzic-sie",
+        "polish": "wstydzić się",
+        "aiStatus": "complete",
+        "synonym": "czuć wstyd",
+        "example": "jak bardzo się za niego wstydzi",
+        "translationRu": "стыдиться",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "podroz",
+        "polish": "podróż",
+        "aiStatus": "complete",
+        "translationRu": "поездка, путешествие",
+        "synonym": "wycieczka",
+        "example": "To była długa podróż.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "wynajelismy",
+        "polish": "wynajęliśmy",
+        "aiStatus": "complete",
+        "synonym": "wynajmowaliśmy",
+        "translationRu": "мы сняли, арендовали",
+        "example": "Wynajęliśmy samochód na tydzień.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "przytulnie",
-        "polish": "przytulnie",
+        "id": "grzybobranie",
+        "polish": "grzybobranie",
         "aiStatus": "complete",
-        "translationRu": "уютно",
-        "synonym": "swojsko",
-        "example": "W tym pokoju jest przytulnie.",
+        "translationRu": "сбор грибов",
+        "synonym": "zbieranie grzybów",
+        "example": "Pojechaliśmy na grzybobranie do lasu.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "nie-moge-sie-doczekac",
+        "polish": "Nie mogę się doczekać",
+        "aiStatus": "complete",
+        "translationRu": "Не могу дождаться",
+        "synonym": "z niecierpliwością czekam",
+        "example": "Nie mogę się doczekać wakacji.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "wspinac-sie-4",
+        "polish": "wspinać się",
+        "aiStatus": "complete",
+        "translationRu": "взбираться, карабкаться",
+        "synonym": "piąć się",
+        "example": "Wspinamy się na szczyt.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "zszedl",
+        "polish": "zszedł",
+        "aiStatus": "complete",
+        "translationRu": "сошёл, спустился",
+        "synonym": "zstąpił",
+        "example": "Zszedł ze schodów bardzo szybko.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "nieunikniona",
-        "polish": "nieunikniona",
+        "id": "rekreacja-2",
+        "polish": "rekreacja",
         "aiStatus": "complete",
-        "translationRu": "неизбежная (ж.р.)",
-        "synonym": "niemożliwa do uniknięcia",
-        "example": "Ta rozmowa była nieunikniona.",
-        "firstSeenAt": "2026-08-22"
-      },
-      {
-        "id": "zaleta",
-        "polish": "zaleta",
-        "aiStatus": "complete",
-        "translationRu": "достоинство, преимущество",
-        "synonym": "plus",
-        "example": "Największą zaletą tego mieszkania jest lokalizacja.",
-        "firstSeenAt": "2026-08-22"
-      },
-      {
-        "id": "rusek",
-        "polish": "Rusek",
-        "aiStatus": "complete",
-        "translationRu": "разговорное прозвище русского",
-        "synonym": "Ruski",
+        "translationRu": "отдых, рекреация",
+        "synonym": "wypoczynek",
+        "example": "W parku jest strefa rekreacji.",
         "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "krok-etap-poziom",
-        "polish": "krok - etap - poziom",
-        "aiStatus": "complete",
-        "translationRu": "шаг — этап — уровень",
-        "synonym": "etap",
-        "example": "To pierwszy etap dużego projektu.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "oszczednosci",
-        "polish": "oszczędności",
-        "aiStatus": "complete",
-        "translationRu": "сбережения",
-        "synonym": "odłożone pieniądze",
-        "example": "Mam trochę oszczędności na koncie.",
-        "firstSeenAt": "2026-08-22"
-      },
-      {
-        "id": "wyswietlenie",
-        "polish": "wyświetlenie",
-        "aiStatus": "complete",
-        "translationRu": "просмотр, отображение",
-        "synonym": "odsłona",
-        "example": "Film ma milion wyświetleń.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "trudno",
-        "polish": "trudno",
-        "aiStatus": "complete",
-        "translationRu": "трудно, тяжело",
-        "synonym": "ciężko",
-        "example": "Trudno mi to zrozumieć.",
-        "firstSeenAt": "2026-05-02"
       }
     ],
     "grammarRule": {
