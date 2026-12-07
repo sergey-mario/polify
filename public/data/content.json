@@ -1,97 +1,96 @@
 {
-  "generatedAt": "2026-12-06T12:51:01.742Z",
+  "generatedAt": "2026-12-07T14:37:46.959Z",
   "dailyPractice": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "words": [
       {
-        "id": "zlapac-2",
-        "polish": "złapać",
+        "id": "nie-fer",
+        "polish": "nie fer",
         "aiStatus": "complete",
-        "translationRu": "поймать, схватить",
-        "synonym": "schwytać",
-        "example": "Złapał piłkę w locie.",
+        "synonym": "coś jest nieuczciwe, niesprawiedliwe lub niezgodne z zasadami",
+        "translationRu": "нечестно (англицизм от 'not fair')",
+        "example": "To nie fer, że on dostał więcej niż ja.",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "spotkac-sie",
-        "polish": "spotkać się",
+        "id": "cofnac-sie-w-czasie",
+        "polish": "cofnąć się w czasie",
         "aiStatus": "complete",
-        "translationRu": "встретиться",
-        "synonym": "zobaczyć się",
-        "example": "Spotkajmy się jutro.",
+        "translationRu": "вернуться во времени",
+        "synonym": "wrócić do przeszłości",
+        "example": "Gdybym mógł cofnąć się w czasie, zrobiłbym to inaczej.",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "wstydzic-sie",
-        "polish": "wstydzić się",
+        "id": "trudno",
+        "polish": "trudno",
         "aiStatus": "complete",
-        "synonym": "czuć wstyd",
-        "example": "jak bardzo się za niego wstydzi",
-        "translationRu": "стыдиться",
+        "translationRu": "трудно, тяжело",
+        "synonym": "ciężko",
+        "example": "Trudno mi to zrozumieć.",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "podroz",
-        "polish": "podróż",
+        "id": "klocic-sie-2",
+        "polish": "kłócić się",
         "aiStatus": "complete",
-        "translationRu": "поездка, путешествие",
-        "synonym": "wycieczka",
-        "example": "To była długa podróż.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "wynajelismy",
-        "polish": "wynajęliśmy",
-        "aiStatus": "complete",
-        "synonym": "wynajmowaliśmy",
-        "translationRu": "мы сняли, арендовали",
-        "example": "Wynajęliśmy samochód na tydzień.",
+        "synonym": "kłótnia",
+        "translationRu": "ссориться",
+        "example": "Dzieci znowu się kłócą.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "grzybobranie",
-        "polish": "grzybobranie",
+        "id": "zapiac-pas",
+        "polish": "zapiąć pas",
         "aiStatus": "complete",
-        "translationRu": "сбор грибов",
-        "synonym": "zbieranie grzybów",
-        "example": "Pojechaliśmy na grzybobranie do lasu.",
+        "example": "Zapięła pas i była gotowa do jazdy",
+        "translationRu": "пристегнуть ремень",
+        "synonym": "zapiąć pasy",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "nie-moge-sie-doczekac",
-        "polish": "Nie mogę się doczekać",
+        "id": "wydarzyc-sie",
+        "polish": "wydarzyć się",
         "aiStatus": "complete",
-        "translationRu": "Не могу дождаться",
-        "synonym": "z niecierpliwością czekam",
-        "example": "Nie mogę się doczekać wakacji.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "wspinac-sie-4",
-        "polish": "wspinać się",
-        "aiStatus": "complete",
-        "translationRu": "взбираться, карабкаться",
-        "synonym": "piąć się",
-        "example": "Wspinamy się na szczyt.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "zszedl",
-        "polish": "zszedł",
-        "aiStatus": "complete",
-        "translationRu": "сошёл, спустился",
-        "synonym": "zstąpił",
-        "example": "Zszedł ze schodów bardzo szybko.",
+        "translationRu": "произойти",
+        "synonym": "zdarzyć się",
+        "example": "Coś dziwnego się wydarzyło.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "rekreacja-2",
-        "polish": "rekreacja",
+        "id": "wbrew-przewidywaniom",
+        "polish": "wbrew przewidywaniom",
         "aiStatus": "complete",
-        "translationRu": "отдых, рекреация",
-        "synonym": "wypoczynek",
-        "example": "W parku jest strefa rekreacji.",
+        "translationRu": "вопреки предсказаниям",
+        "synonym": "wbrew oczekiwaniom",
+        "example": "Wbrew przewidywaniom, pogoda była piękna.",
         "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "przeciwienstwo",
+        "polish": "przeciwieństwo",
+        "aiStatus": "complete",
+        "synonym": "osoba, rzecz lub zjawisko całkowicie różne od innego, stanowiące jego kontrast, odwrotność lub sprzeczność (antonim)",
+        "translationRu": "противоположность",
+        "example": "Miłość to przeciwieństwo nienawiści.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "dotrwalam-do-switu",
+        "polish": "dotrwałam do świtu",
+        "aiStatus": "complete",
+        "example": "дожила / продержалась до рассвета",
+        "translationRu": "я продержалась / дожила до рассвета",
+        "firstSeenAt": "2026-09-21"
+      },
+      {
+        "id": "potrafili-drwic",
+        "polish": "Potrafili drwić",
+        "aiStatus": "complete",
+        "translationRu": "они умели насмехаться, издеваться (словесно)",
+        "synonym": "naśmiewać się",
+        "example": "Potrafili drwić z każdego, kto się różnił.",
+        "firstSeenAt": "2026-08-22"
       }
     ],
     "grammarRule": {
