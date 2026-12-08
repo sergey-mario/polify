@@ -1,95 +1,94 @@
 {
-  "generatedAt": "2026-12-07T14:37:46.959Z",
+  "generatedAt": "2026-12-08T15:08:25.855Z",
   "dailyPractice": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "words": [
       {
-        "id": "nie-fer",
-        "polish": "nie fer",
+        "id": "nietypowe",
+        "polish": "nietypowe",
         "aiStatus": "complete",
-        "synonym": "coś jest nieuczciwe, niesprawiedliwe lub niezgodne z zasadami",
-        "translationRu": "нечестно (англицизм от 'not fair')",
-        "example": "To nie fer, że on dostał więcej niż ja.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "cofnac-sie-w-czasie",
-        "polish": "cofnąć się w czasie",
-        "aiStatus": "complete",
-        "translationRu": "вернуться во времени",
-        "synonym": "wrócić do przeszłości",
-        "example": "Gdybym mógł cofnąć się w czasie, zrobiłbym to inaczej.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "trudno",
-        "polish": "trudno",
-        "aiStatus": "complete",
-        "translationRu": "трудно, тяжело",
-        "synonym": "ciężko",
-        "example": "Trudno mi to zrozumieć.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "klocic-sie-2",
-        "polish": "kłócić się",
-        "aiStatus": "complete",
-        "synonym": "kłótnia",
-        "translationRu": "ссориться",
-        "example": "Dzieci znowu się kłócą.",
+        "translationRu": "нетипичные",
+        "synonym": "niestandardowe",
+        "example": "To były nietypowe okoliczności.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "zapiac-pas",
-        "polish": "zapiąć pas",
+        "id": "po-co",
+        "polish": "po co",
         "aiStatus": "complete",
-        "example": "Zapięła pas i była gotowa do jazdy",
-        "translationRu": "пристегнуть ремень",
-        "synonym": "zapiąć pasy",
+        "translationRu": "зачем, для чего",
+        "example": "Po co mi to mówisz?",
+        "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "wzruszyc-ramionami",
+        "polish": "wzruszyć ramionami",
+        "aiStatus": "complete",
+        "synonym": "podnieść ramiona / nie wiedzieć, co powiedzieć",
+        "example": "Na pytanie tylko wzruszyć ramionami",
+        "translationRu": "пожать плечами",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "wydarzyc-sie",
-        "polish": "wydarzyć się",
+        "id": "popis",
+        "polish": "popis",
         "aiStatus": "complete",
-        "translationRu": "произойти",
-        "synonym": "zdarzyć się",
-        "example": "Coś dziwnego się wydarzyło.",
+        "translationRu": "показное выступление, демонстрация мастерства",
+        "synonym": "pokaz",
+        "example": "To był prawdziwy popis jego umiejętności aktorskich.",
+        "firstSeenAt": "2026-09-09"
+      },
+      {
+        "id": "ogolnie-mowiac",
+        "polish": "ogólnie mówiąc",
+        "aiStatus": "complete",
+        "translationRu": "вообще говоря",
+        "synonym": "generalnie",
+        "example": "Ogólnie mówiąc, jestem zadowolony.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "wbrew-przewidywaniom",
-        "polish": "wbrew przewidywaniom",
+        "id": "znac-jezyk",
+        "polish": "znac język",
         "aiStatus": "complete",
-        "translationRu": "вопреки предсказаниям",
-        "synonym": "wbrew oczekiwaniom",
-        "example": "Wbrew przewidywaniom, pogoda była piękna.",
+        "translationRu": "знать язык (опечатка от znać)",
+        "synonym": "posługiwać się językiem",
+        "example": "Warto znać przynajmniej jeden język obcy.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "przeciwienstwo",
-        "polish": "przeciwieństwo",
+        "id": "konsumpcja",
+        "polish": "konsumpcja",
         "aiStatus": "complete",
-        "synonym": "osoba, rzecz lub zjawisko całkowicie różne od innego, stanowiące jego kontrast, odwrotność lub sprzeczność (antonim)",
-        "translationRu": "противоположность",
-        "example": "Miłość to przeciwieństwo nienawiści.",
+        "translationRu": "потребление",
+        "synonym": "spożycie",
+        "example": "Konsumpcja mięsa w Polsce rośnie z roku na rok.",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "dotrwalam-do-switu",
-        "polish": "dotrwałam do świtu",
+        "id": "wynalazki",
+        "polish": "wynalazki",
         "aiStatus": "complete",
-        "example": "дожила / продержалась до рассвета",
-        "translationRu": "я продержалась / дожила до рассвета",
-        "firstSeenAt": "2026-09-21"
+        "translationRu": "изобретения",
+        "synonym": "innowacje",
+        "example": "Edison stworzył wiele wynalazków.",
+        "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "potrafili-drwic",
-        "polish": "Potrafili drwić",
+        "id": "dobre-wyniki",
+        "polish": "dobre wyniki",
         "aiStatus": "complete",
-        "translationRu": "они умели насмехаться, издеваться (словесно)",
-        "synonym": "naśmiewać się",
-        "example": "Potrafili drwić z każdego, kto się różnił.",
+        "translationRu": "хорошие результаты",
+        "synonym": "dobre rezultaty",
+        "example": "Uczniowie osiągnęli dobre wyniki na egzaminie.",
+        "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "zaczela",
+        "polish": "zaczęła",
+        "aiStatus": "complete",
+        "translationRu": "начала (прош. вр. глагола zacząć, ж.р.)",
+        "example": "Zaczęła nową pracę w zeszłym tygodniu.",
         "firstSeenAt": "2026-08-22"
       }
     ],
