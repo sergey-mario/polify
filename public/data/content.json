@@ -1,96 +1,97 @@
 {
-  "generatedAt": "2026-12-10T19:10:56.566Z",
+  "generatedAt": "2026-12-11T20:25:02.553Z",
   "dailyPractice": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "words": [
       {
-        "id": "krok-etap-poziom",
-        "polish": "krok - etap - poziom",
+        "id": "zmarznac",
+        "polish": "zmarznąć",
         "aiStatus": "complete",
-        "translationRu": "шаг — этап — уровень",
-        "synonym": "etap",
-        "example": "To pierwszy etap dużego projektu.",
+        "synonym": "odczuwać mróz",
+        "example": "Chyba bardzo zmarzliście!",
+        "translationRu": "замёрзнуть",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "wykrakac",
-        "polish": "wykrakać",
+        "id": "wywierac-wplyw",
+        "polish": "wywierać wpływ",
         "aiStatus": "complete",
-        "translationRu": "накаркать",
-        "synonym": "przepowiedzieć (złowieszczo)",
-        "example": "Nie chcę tego wykrakać, ale wygląda dobrze.",
+        "synonym": "dawać wynik/ oddziaływać",
+        "translationRu": "оказывать влияние",
+        "example": "Rodzice wywierają duży wpływ na dzieci.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "skuteczny-2",
-        "polish": "skuteczny",
+        "id": "dac-zezwolenie",
+        "polish": "dać zezwolenie",
         "aiStatus": "complete",
-        "translationRu": "эффективный, результативный",
-        "synonym": "efektywny",
-        "example": "To bardzo skuteczny sposób na naukę języka.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "kibicowac",
-        "polish": "kibicować",
-        "aiStatus": "complete",
-        "translationRu": "болеть за (команду), поддерживать",
-        "synonym": "wspierać",
-        "example": "Będziemy kibicować naszej reprezentacji.",
-        "firstSeenAt": "2026-08-22"
-      },
-      {
-        "id": "kulturalnie",
-        "polish": "kulturalnie",
-        "aiStatus": "complete",
-        "synonym": "uprzejmie/ taktownie/ grzecznie",
-        "translationRu": "культурно, вежливо",
-        "example": "Proszę zachowywać się kulturalnie.",
-        "firstSeenAt": "2026-08-22"
-      },
-      {
-        "id": "porzadek",
-        "polish": "porządek",
-        "aiStatus": "complete",
-        "translationRu": "порядок",
-        "synonym": "ład",
-        "example": "Muszę zrobić porządek w swoim pokoju.",
-        "firstSeenAt": "2026-08-22"
-      },
-      {
-        "id": "fachowy",
-        "polish": "fachowy",
-        "aiStatus": "complete",
-        "synonym": "profesjonalny",
-        "example": "Mieć fachowe doświadczenie",
-        "translationRu": "профессиональный, квалифицированный",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "unikamy-tematu",
-        "polish": "unikamy tematu",
-        "aiStatus": "complete",
-        "translationRu": "мы избегаем темы",
-        "synonym": "omijamy temat",
-        "firstSeenAt": "2026-08-22"
-      },
-      {
-        "id": "nie-do-zrozumienia",
-        "polish": "nie do zrozumienia",
-        "aiStatus": "complete",
-        "translationRu": "непонятно, непостижимо",
-        "synonym": "niezrozumiały",
-        "example": "Jego zachowanie było nie do zrozumienia.",
+        "translationRu": "дать разрешение",
+        "synonym": "udzielić pozwolenia",
+        "example": "Urząd dał nam zezwolenie na budowę.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "oczekiwac",
-        "polish": "oczekiwać",
+        "id": "znac-jezyk",
+        "polish": "znac język",
         "aiStatus": "complete",
-        "translationRu": "ожидать",
-        "synonym": "czekać na",
-        "example": "Oczekujemy dobrych wyników.",
+        "translationRu": "знать язык (опечатка от znać)",
+        "synonym": "posługiwać się językiem",
+        "example": "Warto znać przynajmniej jeden język obcy.",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "zalazek-wyobrazenia",
+        "polish": "zalążek wyobrażenia",
+        "aiStatus": "complete",
+        "translationRu": "зачаток представления",
+        "synonym": "początek pomysłu",
+        "example": "W jego głowie pojawił się zalążek wyobrażenia o nowym projekcie.",
+        "firstSeenAt": "2026-11-05"
+      },
+      {
+        "id": "co-roku",
+        "polish": "co roku",
+        "aiStatus": "complete",
+        "translationRu": "каждый год",
+        "synonym": "corocznie",
+        "example": "Co roku jeździmy nad morze.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "sprawia-przyjemnosc",
+        "polish": "sprawia przyjemność",
+        "aiStatus": "complete",
+        "translationRu": "приносит удовольствие",
+        "synonym": "daje radość",
+        "example": "Czytanie książek sprawia mi przyjemność.",
         "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "natrzec",
+        "polish": "natrzeć",
+        "aiStatus": "partial",
+        "translationRu": "натереть (например, кожу кремом)",
+        "synonym": "posmarować",
+        "example": "Trzeba natrzeć skórę kremem przed wyjściem na słońce.",
+        "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "przenikac",
+        "polish": "przenikać",
+        "aiStatus": "complete",
+        "translationRu": "проникать",
+        "synonym": "wnikać",
+        "example": "Zimno przenika przez ubranie.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "istniec-3",
+        "polish": "istnieć",
+        "aiStatus": "complete",
+        "translationRu": "существовать",
+        "synonym": "być",
+        "example": "Czy duchy naprawdę istnieją?",
+        "firstSeenAt": "2026-05-02"
       }
     ],
     "grammarRule": {
