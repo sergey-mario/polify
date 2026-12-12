@@ -1,97 +1,95 @@
 {
-  "generatedAt": "2026-12-11T20:25:02.553Z",
+  "generatedAt": "2026-12-12T19:14:14.051Z",
   "dailyPractice": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "words": [
       {
-        "id": "zmarznac",
-        "polish": "zmarznąć",
+        "id": "odwazac-sie",
+        "polish": "odważać się",
         "aiStatus": "complete",
-        "synonym": "odczuwać mróz",
-        "example": "Chyba bardzo zmarzliście!",
-        "translationRu": "замёрзнуть",
-        "firstSeenAt": "2026-05-02"
+        "synonym": "Nie odważyłem się zapytać",
+        "translationRu": "осмеливаться, решаться",
+        "example": "Nie odważam się mu powiedzieć prawdy.",
+        "firstSeenAt": "2026-08-22"
       },
       {
-        "id": "wywierac-wplyw",
-        "polish": "wywierać wpływ",
+        "id": "poped",
+        "polish": "popęd",
         "aiStatus": "complete",
-        "synonym": "dawać wynik/ oddziaływać",
-        "translationRu": "оказывать влияние",
-        "example": "Rodzice wywierają duży wpływ na dzieci.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "dac-zezwolenie",
-        "polish": "dać zezwolenie",
-        "aiStatus": "complete",
-        "translationRu": "дать разрешение",
-        "synonym": "udzielić pozwolenia",
-        "example": "Urząd dał nam zezwolenie na budowę.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "znac-jezyk",
-        "polish": "znac język",
-        "aiStatus": "complete",
-        "translationRu": "знать язык (опечатка от znać)",
-        "synonym": "posługiwać się językiem",
-        "example": "Warto znać przynajmniej jeden język obcy.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "zalazek-wyobrazenia",
-        "polish": "zalążek wyobrażenia",
-        "aiStatus": "complete",
-        "translationRu": "зачаток представления",
-        "synonym": "początek pomysłu",
-        "example": "W jego głowie pojawił się zalążek wyobrażenia o nowym projekcie.",
+        "translationRu": "влечение, инстинкт, побуждение",
+        "synonym": "instynkt",
+        "example": "Popęd płciowy jest naturalną potrzebą.",
         "firstSeenAt": "2026-11-05"
       },
       {
-        "id": "co-roku",
-        "polish": "co roku",
+        "id": "sposoby",
+        "polish": "sposoby",
         "aiStatus": "complete",
-        "translationRu": "каждый год",
-        "synonym": "corocznie",
-        "example": "Co roku jeździmy nad morze.",
+        "translationRu": "способы (мн.)",
+        "synonym": "metody",
+        "example": "Istnieje wiele sposobów na rozwiązanie tego problemu.",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "sprawia-przyjemnosc",
-        "polish": "sprawia przyjemność",
+        "id": "motyl",
+        "polish": "motyl",
         "aiStatus": "complete",
-        "translationRu": "приносит удовольствие",
-        "synonym": "daje radość",
-        "example": "Czytanie książek sprawia mi przyjemność.",
+        "translationRu": "бабочка",
+        "example": "Motyl usiadł na kolorowym kwiatku.",
         "firstSeenAt": "2026-08-22"
       },
       {
-        "id": "natrzec",
-        "polish": "natrzeć",
+        "id": "wiedziec-o-czyms",
+        "polish": "wiedzieć o czymś",
+        "aiStatus": "complete",
+        "translationRu": "знать о чём-то",
+        "synonym": "mieć pojęcie o czymś",
+        "example": "Nie wiedziałem o tym spotkaniu.",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "nietypowe",
+        "polish": "nietypowe",
+        "aiStatus": "complete",
+        "translationRu": "нетипичные",
+        "synonym": "niestandardowe",
+        "example": "To były nietypowe okoliczności.",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "na-tyle",
+        "polish": "na tyle",
+        "aiStatus": "complete",
+        "translationRu": "настолько, в такой степени",
+        "synonym": "tak bardzo",
+        "example": "Na tyle dobrze, żeby zrozumieć.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "sprobowalbym-zrobilbym-napisalbym",
+        "polish": "sprobowałbym\nzrobiłbym\nnapisałbym",
         "aiStatus": "partial",
-        "translationRu": "натереть (например, кожу кремом)",
-        "synonym": "posmarować",
-        "example": "Trzeba natrzeć skórę kremem przed wyjściem na słońce.",
+        "translationRu": "я бы попробовал / сделал / написал (условное наклонение)",
+        "synonym": "chciałbym spróbować/zrobić/napisać",
+        "example": "Na twoim miejscu spróbowałbym czegoś nowego.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "nie-wahaj",
+        "polish": "nie wahaj",
+        "aiStatus": "partial",
+        "translationRu": "не сомневайся, не колеблись (обрывок фразы «nie wahaj się»)",
+        "example": "Nie wahaj się zapytać, jeśli czegoś nie rozumiesz.",
+        "firstSeenAt": "2026-09-09"
+      },
+      {
+        "id": "skwalifikowac",
+        "polish": "skwalifikować",
+        "aiStatus": "partial",
+        "translationRu": "квалифицировать, отобрать (вероятно опечатка: zakwalifikować)",
+        "synonym": "wyselekcjonować",
+        "example": "Trener musi zakwalifikować zawodników do finału.",
         "firstSeenAt": "2026-08-22"
-      },
-      {
-        "id": "przenikac",
-        "polish": "przenikać",
-        "aiStatus": "complete",
-        "translationRu": "проникать",
-        "synonym": "wnikać",
-        "example": "Zimno przenika przez ubranie.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "istniec-3",
-        "polish": "istnieć",
-        "aiStatus": "complete",
-        "translationRu": "существовать",
-        "synonym": "być",
-        "example": "Czy duchy naprawdę istnieją?",
-        "firstSeenAt": "2026-05-02"
       }
     ],
     "grammarRule": {
