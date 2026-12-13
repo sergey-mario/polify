@@ -1,95 +1,92 @@
 {
-  "generatedAt": "2026-12-12T19:14:14.051Z",
+  "generatedAt": "2026-12-13T18:47:38.809Z",
   "dailyPractice": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "words": [
       {
-        "id": "odwazac-sie",
-        "polish": "odważać się",
+        "id": "na-biezaco",
+        "polish": "na bieżąco",
         "aiStatus": "complete",
-        "synonym": "Nie odważyłem się zapytać",
-        "translationRu": "осмеливаться, решаться",
-        "example": "Nie odważam się mu powiedzieć prawdy.",
-        "firstSeenAt": "2026-08-22"
-      },
-      {
-        "id": "poped",
-        "polish": "popęd",
-        "aiStatus": "complete",
-        "translationRu": "влечение, инстинкт, побуждение",
-        "synonym": "instynkt",
-        "example": "Popęd płciowy jest naturalną potrzebą.",
-        "firstSeenAt": "2026-11-05"
-      },
-      {
-        "id": "sposoby",
-        "polish": "sposoby",
-        "aiStatus": "complete",
-        "translationRu": "способы (мн.)",
-        "synonym": "metody",
-        "example": "Istnieje wiele sposobów na rozwiązanie tego problemu.",
+        "translationRu": "в курсе (текущих дел)",
+        "synonym": "regularnie",
+        "example": "Jestem na bieżąco z wiadomościami.",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "motyl",
-        "polish": "motyl",
-        "aiStatus": "complete",
-        "translationRu": "бабочка",
-        "example": "Motyl usiadł na kolorowym kwiatku.",
-        "firstSeenAt": "2026-08-22"
-      },
-      {
-        "id": "wiedziec-o-czyms",
-        "polish": "wiedzieć o czymś",
-        "aiStatus": "complete",
-        "translationRu": "знать о чём-то",
-        "synonym": "mieć pojęcie o czymś",
-        "example": "Nie wiedziałem o tym spotkaniu.",
+        "id": "okolo-liczbnik-u",
+        "polish": "około + liczbnik + u",
+        "aiStatus": "partial",
+        "translationRu": "грамматическая заметка: \"около\" + числительное + родительный падеж",
+        "example": "Czekaliśmy około pięciu minut.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "nietypowe",
-        "polish": "nietypowe",
+        "id": "mocny-sklad",
+        "polish": "mocny skład",
         "aiStatus": "complete",
-        "translationRu": "нетипичные",
-        "synonym": "niestandardowe",
-        "example": "To były nietypowe okoliczności.",
+        "translationRu": "сильный состав (команды)",
+        "synonym": "silny skład",
+        "example": "Reprezentacja ma bardzo mocny skład na te mistrzostwa.",
+        "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "zbalansowane-odzywanie",
+        "polish": "zbalansowane odzywanie",
+        "aiStatus": "partial",
+        "translationRu": "сбалансированное питание (опечатка: zbalansowane odżywianie)",
+        "synonym": "zdrowa dieta",
+        "example": "Zbalansowane odżywianie jest ważne dla zdrowia.",
+        "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "wystarczajaca",
+        "polish": "wystarczająca",
+        "aiStatus": "complete",
+        "translationRu": "достаточная (ж. р.)",
+        "example": "To wystarczająca ilość jedzenia na wszystkich.",
+        "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "dowpcip",
+        "polish": "dowpcip",
+        "aiStatus": "partial",
+        "translationRu": "анекдот, шутка (опечатка от dowcip)",
+        "synonym": "żart",
+        "example": "Opowiedział świetny dowcip na imprezie.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "swierszcz",
+        "polish": "świerszcz",
+        "aiStatus": "complete",
+        "translationRu": "сверчок",
+        "example": "Wieczorem słychać było świerszcze w trawie.",
+        "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "sie-nie-udalo",
+        "polish": "się nie udało",
+        "aiStatus": "complete",
+        "translationRu": "не получилось",
+        "synonym": "nie wyszło",
+        "example": "Plan się nie udał.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "na-tyle",
-        "polish": "na tyle",
-        "aiStatus": "complete",
-        "translationRu": "настолько, в такой степени",
-        "synonym": "tak bardzo",
-        "example": "Na tyle dobrze, żeby zrozumieć.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "sprobowalbym-zrobilbym-napisalbym",
-        "polish": "sprobowałbym\nzrobiłbym\nnapisałbym",
+        "id": "ludzie-nie-moga-zalozyc-konta-nie-konto",
+        "polish": "ludzie nie mogą założyć konta - nie konto",
         "aiStatus": "partial",
-        "translationRu": "я бы попробовал / сделал / написал (условное наклонение)",
-        "synonym": "chciałbym spróbować/zrobić/napisać",
-        "example": "Na twoim miejscu spróbowałbym czegoś nowego.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "nie-wahaj",
-        "polish": "nie wahaj",
-        "aiStatus": "partial",
-        "translationRu": "не сомневайся, не колеблись (обрывок фразы «nie wahaj się»)",
-        "example": "Nie wahaj się zapytać, jeśli czegoś nie rozumiesz.",
+        "translationRu": "люди не могут открыть счёт (не «konto» без правильного падежа)",
+        "example": "Ludzie nie mogą założyć konta bez dokumentu tożsamości.",
         "firstSeenAt": "2026-09-09"
       },
       {
-        "id": "skwalifikowac",
-        "polish": "skwalifikować",
+        "id": "wszystkie-slowa-nie-wszyscy-slowy",
+        "polish": "wszystkie słowa - nie ,,wszyscy słowy''",
         "aiStatus": "partial",
-        "translationRu": "квалифицировать, отобрать (вероятно опечатка: zakwalifikować)",
-        "synonym": "wyselekcjonować",
-        "example": "Trener musi zakwalifikować zawodników do finału.",
-        "firstSeenAt": "2026-08-22"
+        "translationRu": "все слова (не «wszyscy słowy» — ошибка согласования)",
+        "example": "Wszystkie słowa w tym tekście są proste.",
+        "firstSeenAt": "2026-09-09"
       }
     ],
     "grammarRule": {
