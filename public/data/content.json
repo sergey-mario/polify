@@ -1,92 +1,96 @@
 {
-  "generatedAt": "2026-12-13T18:47:38.809Z",
+  "generatedAt": "2026-12-14T20:22:02.721Z",
   "dailyPractice": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "words": [
       {
-        "id": "na-biezaco",
-        "polish": "na bieżąco",
+        "id": "czasem-czasami",
+        "polish": "czasem/czasami",
         "aiStatus": "complete",
-        "translationRu": "в курсе (текущих дел)",
-        "synonym": "regularnie",
-        "example": "Jestem na bieżąco z wiadomościami.",
+        "translationRu": "иногда",
+        "synonym": "niekiedy",
+        "example": "Czasem wracam do domu pieszo.",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "okolo-liczbnik-u",
-        "polish": "około + liczbnik + u",
-        "aiStatus": "partial",
-        "translationRu": "грамматическая заметка: \"около\" + числительное + родительный падеж",
-        "example": "Czekaliśmy około pięciu minut.",
+        "id": "na-pierwszy-rzut-oka",
+        "polish": "na pierwszy rzut oka",
+        "aiStatus": "complete",
+        "translationRu": "на первый взгляд",
+        "synonym": "na pierwszy widok",
+        "example": "Na pierwszy rzut oka wszystko wygląda dobrze.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "mocny-sklad",
-        "polish": "mocny skład",
+        "id": "przewlekla-choroba",
+        "polish": "przewlekła choroba",
         "aiStatus": "complete",
-        "translationRu": "сильный состав (команды)",
-        "synonym": "silny skład",
-        "example": "Reprezentacja ma bardzo mocny skład na te mistrzostwa.",
-        "firstSeenAt": "2026-08-22"
+        "translationRu": "хроническая болезнь",
+        "synonym": "choroba chroniczna",
+        "example": "Cukrzyca jest przewlekłą chorobą.",
+        "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "zbalansowane-odzywanie",
-        "polish": "zbalansowane odzywanie",
-        "aiStatus": "partial",
-        "translationRu": "сбалансированное питание (опечатка: zbalansowane odżywianie)",
-        "synonym": "zdrowa dieta",
-        "example": "Zbalansowane odżywianie jest ważne dla zdrowia.",
-        "firstSeenAt": "2026-08-22"
-      },
-      {
-        "id": "wystarczajaca",
-        "polish": "wystarczająca",
+        "id": "moc",
+        "polish": "móc",
         "aiStatus": "complete",
-        "translationRu": "достаточная (ж. р.)",
-        "example": "To wystarczająca ilość jedzenia na wszystkich.",
-        "firstSeenAt": "2026-08-22"
-      },
-      {
-        "id": "dowpcip",
-        "polish": "dowpcip",
-        "aiStatus": "partial",
-        "translationRu": "анекдот, шутка (опечатка от dowcip)",
-        "synonym": "żart",
-        "example": "Opowiedział świetny dowcip na imprezie.",
+        "translationRu": "мочь",
+        "synonym": "potrafić",
+        "example": "Czy mogę zadać pytanie?",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "swierszcz",
-        "polish": "świerszcz",
+        "id": "odpady",
+        "polish": "odpady",
         "aiStatus": "complete",
-        "translationRu": "сверчок",
-        "example": "Wieczorem słychać było świerszcze w trawie.",
-        "firstSeenAt": "2026-08-22"
+        "translationRu": "отходы, мусор",
+        "synonym": "śmieci",
+        "example": "Sortujemy odpady do recyklingu.",
+        "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "sie-nie-udalo",
-        "polish": "się nie udało",
+        "id": "nabial",
+        "polish": "nabiał",
         "aiStatus": "complete",
-        "translationRu": "не получилось",
-        "synonym": "nie wyszło",
-        "example": "Plan się nie udał.",
+        "translationRu": "молочные продукты",
+        "synonym": "produkty mleczne",
+        "example": "Nie jem nabiału.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "spolecznosc",
+        "polish": "społeczność",
+        "aiStatus": "complete",
+        "translationRu": "сообщество",
+        "synonym": "wspólnota",
+        "example": "To silna lokalna społeczność.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "ludzie-nie-moga-zalozyc-konta-nie-konto",
-        "polish": "ludzie nie mogą założyć konta - nie konto",
-        "aiStatus": "partial",
-        "translationRu": "люди не могут открыть счёт (не «konto» без правильного падежа)",
-        "example": "Ludzie nie mogą założyć konta bez dokumentu tożsamości.",
-        "firstSeenAt": "2026-09-09"
+        "id": "ufac",
+        "polish": "ufać",
+        "aiStatus": "complete",
+        "translationRu": "доверять",
+        "synonym": "wierzyć komuś",
+        "example": "Ufam swoim przyjaciołom.",
+        "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "wszystkie-slowa-nie-wszyscy-slowy",
-        "polish": "wszystkie słowa - nie ,,wszyscy słowy''",
+        "id": "osoby-one",
+        "polish": "osoby - one",
         "aiStatus": "partial",
-        "translationRu": "все слова (не «wszyscy słowy» — ошибка согласования)",
-        "example": "Wszystkie słowa w tym tekście są proste.",
-        "firstSeenAt": "2026-09-09"
+        "translationRu": "люди, лица — они (грамматическая пометка: для этого рода/числа используется местоимение 'one')",
+        "example": "Te osoby przyszły pierwsze na spotkanie.",
+        "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "pamiatka",
+        "polish": "pamiątka",
+        "aiStatus": "complete",
+        "translationRu": "сувенир, память (на память)",
+        "synonym": "upominek",
+        "example": "Kupiłem pamiątkę z Krakowa.",
+        "firstSeenAt": "2026-05-02"
       }
     ],
     "grammarRule": {
