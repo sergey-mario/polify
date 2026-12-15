@@ -1,96 +1,95 @@
 {
-  "generatedAt": "2026-12-14T20:22:02.721Z",
+  "generatedAt": "2026-12-15T23:59:39.185Z",
   "dailyPractice": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "words": [
       {
-        "id": "czasem-czasami",
-        "polish": "czasem/czasami",
+        "id": "praca-sie-zmienia",
+        "polish": "praca się zmienia",
         "aiStatus": "complete",
-        "translationRu": "иногда",
-        "synonym": "niekiedy",
-        "example": "Czasem wracam do domu pieszo.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "na-pierwszy-rzut-oka",
-        "polish": "na pierwszy rzut oka",
-        "aiStatus": "complete",
-        "translationRu": "на первый взгляд",
-        "synonym": "na pierwszy widok",
-        "example": "Na pierwszy rzut oka wszystko wygląda dobrze.",
+        "translationRu": "работа меняется",
+        "synonym": "praca ulega zmianie",
+        "example": "Rynek pracy się zmienia bardzo szybko.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "przewlekla-choroba",
-        "polish": "przewlekła choroba",
+        "id": "ciemniec",
+        "polish": "ciemnieć",
         "aiStatus": "complete",
-        "translationRu": "хроническая болезнь",
-        "synonym": "choroba chroniczna",
-        "example": "Cukrzyca jest przewlekłą chorobą.",
+        "translationRu": "темнеть",
+        "synonym": "mrocznieć",
+        "example": "Niebo zaczęło ciemnieć.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "moc",
-        "polish": "móc",
+        "id": "pojsc-z-torbami",
+        "polish": "pójść z torbami",
         "aiStatus": "complete",
-        "translationRu": "мочь",
-        "synonym": "potrafić",
-        "example": "Czy mogę zadać pytanie?",
+        "synonym": "stracić wszystko",
+        "example": "Prowadzić firmę źle i szybko pójść z torbami",
+        "translationRu": "разориться (идиома, букв. 'уйти с сумками')",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "odpady",
-        "polish": "odpady",
+        "id": "slowka-nie-slowki",
+        "polish": "słówka (nie słówki)",
         "aiStatus": "complete",
-        "translationRu": "отходы, мусор",
-        "synonym": "śmieci",
-        "example": "Sortujemy odpady do recyklingu.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "nabial",
-        "polish": "nabiał",
-        "aiStatus": "complete",
-        "translationRu": "молочные продукты",
-        "synonym": "produkty mleczne",
-        "example": "Nie jem nabiału.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "spolecznosc",
-        "polish": "społeczność",
-        "aiStatus": "complete",
-        "translationRu": "сообщество",
-        "synonym": "wspólnota",
-        "example": "To silna lokalna społeczność.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "ufac",
-        "polish": "ufać",
-        "aiStatus": "complete",
-        "translationRu": "доверять",
-        "synonym": "wierzyć komuś",
-        "example": "Ufam swoim przyjaciołom.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "osoby-one",
-        "polish": "osoby - one",
-        "aiStatus": "partial",
-        "translationRu": "люди, лица — они (грамматическая пометка: для этого рода/числа используется местоимение 'one')",
-        "example": "Te osoby przyszły pierwsze na spotkanie.",
+        "translationRu": "словечки, слова (правильная форма мн.ч. от 'słówko' — не 'słówki')",
+        "example": "Musimy powtórzyć nowe słówka.",
         "firstSeenAt": "2026-08-22"
       },
       {
-        "id": "pamiatka",
-        "polish": "pamiątka",
+        "id": "wyczuwalnie",
+        "polish": "wyczuwalnie",
         "aiStatus": "complete",
-        "translationRu": "сувенир, память (на память)",
-        "synonym": "upominek",
-        "example": "Kupiłem pamiątkę z Krakowa.",
+        "translationRu": "ощутимо, заметно",
+        "example": "Temperatura spadła wyczuwalnie.",
+        "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "zastanawiac-sie",
+        "polish": "zastanawiać się",
+        "aiStatus": "complete",
+        "translationRu": "задумываться",
+        "synonym": "rozmyślać",
+        "example": "Zastanawiam się, co robić dalej.",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "opinia-ona",
+        "polish": "opinia - ona",
+        "aiStatus": "partial",
+        "translationRu": "мнение (она, грам. род)",
+        "synonym": "zdanie",
+        "example": "Jego opinia zawsze się liczy.",
         "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "odprawa",
+        "polish": "odprawa",
+        "aiStatus": "complete",
+        "translationRu": "регистрация (на рейс), инструктаж",
+        "synonym": "rejestracja",
+        "example": "Odprawa na lotnisku trwała godzinę.",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "zwariowany-czlowiek",
+        "polish": "zwariowany człowiek",
+        "aiStatus": "complete",
+        "translationRu": "сумасшедший человек",
+        "synonym": "szalony człowiek",
+        "example": "To zwariowany człowiek.",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "wbrew-pozorom",
+        "polish": "wbrew pozorom",
+        "aiStatus": "complete",
+        "translationRu": "несмотря на видимость, на самом деле",
+        "synonym": "w rzeczywistości",
+        "example": "Wbrew pozorom, to nie było trudne.",
+        "firstSeenAt": "2026-08-22"
       }
     ],
     "grammarRule": {
