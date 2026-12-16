@@ -1,95 +1,95 @@
 {
-  "generatedAt": "2026-12-15T23:59:39.185Z",
+  "generatedAt": "2026-12-16T15:01:37.002Z",
   "dailyPractice": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "words": [
       {
-        "id": "praca-sie-zmienia",
-        "polish": "praca się zmienia",
-        "aiStatus": "complete",
-        "translationRu": "работа меняется",
-        "synonym": "praca ulega zmianie",
-        "example": "Rynek pracy się zmienia bardzo szybko.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "ciemniec",
-        "polish": "ciemnieć",
-        "aiStatus": "complete",
-        "translationRu": "темнеть",
-        "synonym": "mrocznieć",
-        "example": "Niebo zaczęło ciemnieć.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "pojsc-z-torbami",
-        "polish": "pójść z torbami",
-        "aiStatus": "complete",
-        "synonym": "stracić wszystko",
-        "example": "Prowadzić firmę źle i szybko pójść z torbami",
-        "translationRu": "разориться (идиома, букв. 'уйти с сумками')",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "slowka-nie-slowki",
-        "polish": "słówka (nie słówki)",
-        "aiStatus": "complete",
-        "translationRu": "словечки, слова (правильная форма мн.ч. от 'słówko' — не 'słówki')",
-        "example": "Musimy powtórzyć nowe słówka.",
-        "firstSeenAt": "2026-08-22"
-      },
-      {
-        "id": "wyczuwalnie",
-        "polish": "wyczuwalnie",
-        "aiStatus": "complete",
-        "translationRu": "ощутимо, заметно",
-        "example": "Temperatura spadła wyczuwalnie.",
-        "firstSeenAt": "2026-08-22"
-      },
-      {
-        "id": "zastanawiac-sie",
-        "polish": "zastanawiać się",
-        "aiStatus": "complete",
-        "translationRu": "задумываться",
-        "synonym": "rozmyślać",
-        "example": "Zastanawiam się, co robić dalej.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "opinia-ona",
-        "polish": "opinia - ona",
+        "id": "na-nia-ja",
+        "polish": "na nią- ją",
         "aiStatus": "partial",
-        "translationRu": "мнение (она, грам. род)",
-        "synonym": "zdanie",
-        "example": "Jego opinia zawsze się liczy.",
+        "translationRu": "на неё / её (вин. падеж)",
+        "example": "Patrzę na nią i widzę ją z daleka.",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "odprawa",
-        "polish": "odprawa",
+        "id": "potknac-sie",
+        "polish": "potknąć się",
         "aiStatus": "complete",
-        "translationRu": "регистрация (на рейс), инструктаж",
-        "synonym": "rejestracja",
-        "example": "Odprawa na lotnisku trwała godzinę.",
-        "firstSeenAt": "2026-07-17"
+        "synonym": "stracić równowagę",
+        "example": "Potknął się o kamień",
+        "translationRu": "споткнуться",
+        "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "zwariowany-czlowiek",
-        "polish": "zwariowany człowiek",
+        "id": "wsparcie",
+        "polish": "wsparcie",
         "aiStatus": "complete",
-        "translationRu": "сумасшедший человек",
-        "synonym": "szalony człowiek",
-        "example": "To zwariowany człowiek.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "wbrew-pozorom",
-        "polish": "wbrew pozorom",
-        "aiStatus": "complete",
-        "translationRu": "несмотря на видимость, на самом деле",
-        "synonym": "w rzeczywistości",
-        "example": "Wbrew pozorom, to nie było trudne.",
+        "translationRu": "поддержка",
+        "synonym": "pomoc",
+        "example": "Dziękuję za wsparcie w trudnym czasie.",
         "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "przekazac-informacje",
+        "polish": "przekazać informację",
+        "aiStatus": "complete",
+        "translationRu": "передать информацию",
+        "synonym": "podać informację",
+        "example": "Musimy szybko przekazać tę informację rodzicom.",
+        "firstSeenAt": "2026-09-09"
+      },
+      {
+        "id": "bez-spiechu",
+        "polish": "bez śpiechu",
+        "aiStatus": "complete",
+        "translationRu": "не спеша (опечатка от bez pośpiechu)",
+        "synonym": "powoli",
+        "example": "Zrób to bez pośpiechu.",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "gospodarka",
+        "polish": "gospodarka",
+        "aiStatus": "complete",
+        "translationRu": "экономика, хозяйство",
+        "synonym": "ekonomia",
+        "example": "Polska gospodarka rozwija się szybko.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "znalezc-zloty-srodek",
+        "polish": "znaleźć złoty środek",
+        "aiStatus": "complete",
+        "translationRu": "найти золотую середину",
+        "synonym": "znaleźć kompromis",
+        "example": "Musimy znaleźć złoty środek między pracą a odpoczynkiem.",
+        "firstSeenAt": "2026-09-09"
+      },
+      {
+        "id": "zaslaniac",
+        "polish": "zasłaniać",
+        "aiStatus": "complete",
+        "translationRu": "закрывать, заслонять (несов. вид)",
+        "synonym": "przesłaniać",
+        "example": "Nie zasłaniaj mi widoku.",
+        "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "zul",
+        "polish": "żul",
+        "aiStatus": "complete",
+        "translationRu": "пьяница, бомж (разг.)",
+        "synonym": "menel",
+        "example": "Pod sklepem siedział żul z butelką.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "nawiedzony-dom",
+        "polish": "nawiedzony dom",
+        "aiStatus": "complete",
+        "example": "дом с привидениями",
+        "translationRu": "дом с привидениями",
+        "firstSeenAt": "2026-09-21"
       }
     ],
     "grammarRule": {
