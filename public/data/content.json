@@ -1,95 +1,96 @@
 {
-  "generatedAt": "2026-12-16T15:01:37.002Z",
+  "generatedAt": "2026-12-17T10:44:52.806Z",
   "dailyPractice": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "words": [
       {
-        "id": "na-nia-ja",
-        "polish": "na nią- ją",
-        "aiStatus": "partial",
-        "translationRu": "на неё / её (вин. падеж)",
-        "example": "Patrzę na nią i widzę ją z daleka.",
+        "id": "zapomnialem",
+        "polish": "zapomniałem",
+        "aiStatus": "complete",
+        "translationRu": "я забыл (м.р.)",
+        "synonym": "wyleciało mi z głowy",
+        "example": "Zapomniałem klucze w domu.",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "potknac-sie",
-        "polish": "potknąć się",
+        "id": "domyslilam-sie-dalszego-ciagu",
+        "polish": "domyśliłam się dalszego ciągu",
         "aiStatus": "complete",
-        "synonym": "stracić równowagę",
-        "example": "Potknął się o kamień",
-        "translationRu": "споткнуться",
+        "example": "Я догадался, что произойдет дальше.",
+        "translationRu": "я догадалась, что будет дальше",
+        "firstSeenAt": "2026-09-21"
+      },
+      {
+        "id": "slup",
+        "polish": "słup",
+        "aiStatus": "complete",
+        "translationRu": "столб",
+        "synonym": "słupek",
+        "example": "Samochód uderzył w słup.",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "wsparcie",
-        "polish": "wsparcie",
+        "id": "wloczega",
+        "polish": "włóczęga",
         "aiStatus": "complete",
-        "translationRu": "поддержка",
-        "synonym": "pomoc",
-        "example": "Dziękuję za wsparcie w trudnym czasie.",
+        "translationRu": "бродяга, скиталец",
+        "synonym": "bezdomny",
+        "example": "Na stacji siedział samotny włóczęga.",
         "firstSeenAt": "2026-08-22"
       },
       {
-        "id": "przekazac-informacje",
-        "polish": "przekazać informację",
+        "id": "ale-luz",
+        "polish": "ale luz",
         "aiStatus": "complete",
-        "translationRu": "передать информацию",
-        "synonym": "podać informację",
-        "example": "Musimy szybko przekazać tę informację rodzicom.",
-        "firstSeenAt": "2026-09-09"
+        "translationRu": "ну расслабон, классно (разг.)",
+        "synonym": "luzik, spokojnie",
+        "example": "Ale luz, nie musisz się tak stresować.",
+        "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "bez-spiechu",
-        "polish": "bez śpiechu",
+        "id": "dmie",
+        "polish": "dmie",
         "aiStatus": "complete",
-        "translationRu": "не спеша (опечатка от bez pośpiechu)",
-        "synonym": "powoli",
-        "example": "Zrób to bez pośpiechu.",
+        "translationRu": "дует (от dąć)",
+        "synonym": "wieje",
+        "example": "Wiatr dmie z północy.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "gospodarka",
-        "polish": "gospodarka",
+        "id": "kojarzyc",
+        "polish": "kojarzyć",
         "aiStatus": "complete",
-        "translationRu": "экономика, хозяйство",
-        "synonym": "ekonomia",
-        "example": "Polska gospodarka rozwija się szybko.",
+        "translationRu": "ассоциировать, связывать (мысленно)",
+        "synonym": "łączyć mentalnie",
+        "example": "Z czym kojarzy ci się Polska?",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "znalezc-zloty-srodek",
-        "polish": "znaleźć złoty środek",
+        "id": "wszystko-gra",
+        "polish": "wszystko gra",
         "aiStatus": "complete",
-        "translationRu": "найти золотую середину",
-        "synonym": "znaleźć kompromis",
-        "example": "Musimy znaleźć złoty środek między pracą a odpoczynkiem.",
-        "firstSeenAt": "2026-09-09"
-      },
-      {
-        "id": "zaslaniac",
-        "polish": "zasłaniać",
-        "aiStatus": "complete",
-        "translationRu": "закрывать, заслонять (несов. вид)",
-        "synonym": "przesłaniać",
-        "example": "Nie zasłaniaj mi widoku.",
-        "firstSeenAt": "2026-08-22"
-      },
-      {
-        "id": "zul",
-        "polish": "żul",
-        "aiStatus": "complete",
-        "translationRu": "пьяница, бомж (разг.)",
-        "synonym": "menel",
-        "example": "Pod sklepem siedział żul z butelką.",
+        "translationRu": "всё в порядке (разг.)",
+        "synonym": "wszystko w porządku",
+        "example": "Jak tam? — Wszystko gra!",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "nawiedzony-dom",
-        "polish": "nawiedzony dom",
+        "id": "decydowac",
+        "polish": "decydować",
         "aiStatus": "complete",
-        "example": "дом с привидениями",
-        "translationRu": "дом с привидениями",
-        "firstSeenAt": "2026-09-21"
+        "translationRu": "решать, принимать решение",
+        "synonym": "postanawiać",
+        "example": "Sam decyduję o swoim życiu.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "wspierac-2",
+        "polish": "wspierać",
+        "aiStatus": "complete",
+        "translationRu": "поддерживать",
+        "synonym": "pomagać",
+        "example": "Rodzice mnie wspierają.",
+        "firstSeenAt": "2026-05-02"
       }
     ],
     "grammarRule": {
