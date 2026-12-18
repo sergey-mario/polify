@@ -1,95 +1,94 @@
 {
-  "generatedAt": "2026-12-17T10:44:52.806Z",
+  "generatedAt": "2026-12-18T10:17:14.330Z",
   "dailyPractice": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "words": [
       {
-        "id": "zapomnialem",
-        "polish": "zapomniałem",
+        "id": "swierszcz",
+        "polish": "świerszcz",
         "aiStatus": "complete",
-        "translationRu": "я забыл (м.р.)",
-        "synonym": "wyleciało mi z głowy",
-        "example": "Zapomniałem klucze w domu.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "domyslilam-sie-dalszego-ciagu",
-        "polish": "domyśliłam się dalszego ciągu",
-        "aiStatus": "complete",
-        "example": "Я догадался, что произойдет дальше.",
-        "translationRu": "я догадалась, что будет дальше",
-        "firstSeenAt": "2026-09-21"
-      },
-      {
-        "id": "slup",
-        "polish": "słup",
-        "aiStatus": "complete",
-        "translationRu": "столб",
-        "synonym": "słupek",
-        "example": "Samochód uderzył w słup.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "wloczega",
-        "polish": "włóczęga",
-        "aiStatus": "complete",
-        "translationRu": "бродяга, скиталец",
-        "synonym": "bezdomny",
-        "example": "Na stacji siedział samotny włóczęga.",
+        "translationRu": "сверчок",
+        "example": "Wieczorem słychać było świerszcze w trawie.",
         "firstSeenAt": "2026-08-22"
       },
       {
-        "id": "ale-luz",
-        "polish": "ale luz",
+        "id": "opanowac-przerazenie",
+        "polish": "opanować przerażenie",
         "aiStatus": "complete",
-        "translationRu": "ну расслабон, классно (разг.)",
-        "synonym": "luzik, spokojnie",
-        "example": "Ale luz, nie musisz się tak stresować.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "dmie",
-        "polish": "dmie",
-        "aiStatus": "complete",
-        "translationRu": "дует (от dąć)",
-        "synonym": "wieje",
-        "example": "Wiatr dmie z północy.",
+        "synonym": "opanować strach",
+        "example": "Próbowała opanować przerażenie i zachować spokój",
+        "translationRu": "справиться с ужасом",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "kojarzyc",
-        "polish": "kojarzyć",
+        "id": "bac-sie-2",
+        "polish": "bać się",
         "aiStatus": "complete",
-        "translationRu": "ассоциировать, связывать (мысленно)",
-        "synonym": "łączyć mentalnie",
-        "example": "Z czym kojarzy ci się Polska?",
+        "translationRu": "бояться",
+        "synonym": "obawiać się",
+        "example": "Boję się ciemności.",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "wszystko-gra",
-        "polish": "wszystko gra",
+        "id": "grzybobranie",
+        "polish": "grzybobranie",
         "aiStatus": "complete",
-        "translationRu": "всё в порядке (разг.)",
-        "synonym": "wszystko w porządku",
-        "example": "Jak tam? — Wszystko gra!",
+        "translationRu": "сбор грибов",
+        "synonym": "zbieranie grzybów",
+        "example": "Pojechaliśmy na grzybobranie do lasu.",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "decydowac",
-        "polish": "decydować",
+        "id": "z-rzedu",
+        "polish": "z rzędu",
         "aiStatus": "complete",
-        "translationRu": "решать, принимать решение",
-        "synonym": "postanawiać",
-        "example": "Sam decyduję o swoim życiu.",
+        "translationRu": "подряд",
+        "synonym": "pod rząd",
+        "example": "Wygrał trzy razy z rzędu.",
+        "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "niezbedne-2",
+        "polish": "niezbędne",
+        "aiStatus": "complete",
+        "translationRu": "необходимые, незаменимые",
+        "synonym": "konieczne",
+        "example": "Woda jest niezbędna do życia.",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "wspierac-2",
-        "polish": "wspierać",
+        "id": "fachowca-fachowiec",
+        "polish": "fachowca- Fachowiec",
+        "aiStatus": "partial",
+        "translationRu": "специалист, мастер (fachowiec; fachowca — форма винительного падежа)",
+        "synonym": "specjalista",
+        "example": "Potrzebuję dobrego fachowca do naprawy pralki.",
+        "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "rodzice-nie-rodzicy",
+        "polish": "rodzice (nie rodzicy)",
         "aiStatus": "complete",
-        "translationRu": "поддерживать",
-        "synonym": "pomagać",
-        "example": "Rodzice mnie wspierają.",
+        "translationRu": "родители (правильная форма мн.ч. — 'rodzice', не 'rodzicy')",
+        "example": "Moi rodzice mieszkają w Warszawie.",
+        "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "chec-2",
+        "polish": "chęć",
+        "aiStatus": "complete",
+        "translationRu": "желание, охота",
+        "synonym": "ochota",
+        "example": "Mam chęć na lody.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "wyobrazac-2",
+        "polish": "wyobrażać",
+        "aiStatus": "complete",
+        "translationRu": "представлять (себе)",
+        "synonym": "przedstawiać sobie",
+        "example": "Wyobrażam sobie nasze wakacje.",
         "firstSeenAt": "2026-05-02"
       }
     ],
