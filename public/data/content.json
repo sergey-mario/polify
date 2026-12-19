@@ -1,54 +1,46 @@
 {
-  "generatedAt": "2026-12-18T10:17:14.330Z",
+  "generatedAt": "2026-12-19T09:50:36.407Z",
   "dailyPractice": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "words": [
       {
-        "id": "swierszcz",
-        "polish": "świerszcz",
-        "aiStatus": "complete",
-        "translationRu": "сверчок",
-        "example": "Wieczorem słychać było świerszcze w trawie.",
-        "firstSeenAt": "2026-08-22"
-      },
-      {
-        "id": "opanowac-przerazenie",
-        "polish": "opanować przerażenie",
-        "aiStatus": "complete",
-        "synonym": "opanować strach",
-        "example": "Próbowała opanować przerażenie i zachować spokój",
-        "translationRu": "справиться с ужасом",
+        "id": "przystowac-sie",
+        "polish": "przystować się",
+        "aiStatus": "partial",
+        "translationRu": "приспосабливаться (опечатка от przystosować się)",
+        "synonym": "dostosować się",
+        "example": "Trudno mi się przystosować do nowego miejsca.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "bac-sie-2",
-        "polish": "bać się",
+        "id": "wydarzyc-sie",
+        "polish": "wydarzyć się",
         "aiStatus": "complete",
-        "translationRu": "бояться",
-        "synonym": "obawiać się",
-        "example": "Boję się ciemności.",
+        "translationRu": "произойти",
+        "synonym": "zdarzyć się",
+        "example": "Coś dziwnego się wydarzyło.",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "teto",
+        "polish": "tęto",
+        "aiStatus": "partial",
+        "translationRu": "пульс (опечатка от tętno)",
+        "synonym": "puls",
+        "example": "Po biegu jego tętno było bardzo szybkie.",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "grzybobranie",
-        "polish": "grzybobranie",
+        "id": "zakrywac",
+        "polish": "zakrywać",
         "aiStatus": "complete",
-        "translationRu": "сбор грибов",
-        "synonym": "zbieranie grzybów",
-        "example": "Pojechaliśmy na grzybobranie do lasu.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "z-rzedu",
-        "polish": "z rzędu",
-        "aiStatus": "complete",
-        "translationRu": "подряд",
-        "synonym": "pod rząd",
-        "example": "Wygrał trzy razy z rzędu.",
+        "translationRu": "закрывать, накрывать (несов. вид)",
+        "synonym": "przykrywać",
+        "example": "Zakrywam usta podczas kaszlu.",
         "firstSeenAt": "2026-08-22"
       },
       {
-        "id": "niezbedne-2",
+        "id": "niezbedne",
         "polish": "niezbędne",
         "aiStatus": "complete",
         "translationRu": "необходимые, незаменимые",
@@ -57,39 +49,49 @@
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "fachowca-fachowiec",
-        "polish": "fachowca- Fachowiec",
-        "aiStatus": "partial",
-        "translationRu": "специалист, мастер (fachowiec; fachowca — форма винительного падежа)",
-        "synonym": "specjalista",
-        "example": "Potrzebuję dobrego fachowca do naprawy pralki.",
-        "firstSeenAt": "2026-08-22"
+        "id": "ciezko-trafic-na-cos-wartosciowego",
+        "polish": "ciężko trafić na coś wartościowego",
+        "aiStatus": "complete",
+        "translationRu": "трудно наткнуться на что-то ценное",
+        "synonym": "trudno znaleźć coś wartościowego",
+        "example": "W internecie ciężko trafić na coś naprawdę wartościowego.",
+        "firstSeenAt": "2026-09-09"
       },
       {
-        "id": "rodzice-nie-rodzicy",
-        "polish": "rodzice (nie rodzicy)",
+        "id": "hodowac",
+        "polish": "hodować",
         "aiStatus": "complete",
-        "translationRu": "родители (правильная форма мн.ч. — 'rodzice', не 'rodzicy')",
-        "example": "Moi rodzice mieszkają w Warszawie.",
-        "firstSeenAt": "2026-08-22"
-      },
-      {
-        "id": "chec-2",
-        "polish": "chęć",
-        "aiStatus": "complete",
-        "translationRu": "желание, охота",
-        "synonym": "ochota",
-        "example": "Mam chęć na lody.",
+        "synonym": "hodaować kwiaty",
+        "translationRu": "разводить, выращивать (растения, животных)",
+        "example": "Moi dziadkowie hodują kury i krowy.",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "wyobrazac-2",
-        "polish": "wyobrażać",
+        "id": "slup",
+        "polish": "słup",
         "aiStatus": "complete",
-        "translationRu": "представлять (себе)",
-        "synonym": "przedstawiać sobie",
-        "example": "Wyobrażam sobie nasze wakacje.",
+        "translationRu": "столб",
+        "synonym": "słupek",
+        "example": "Samochód uderzył w słup.",
         "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "wprowadzic",
+        "polish": "wprowadzić",
+        "aiStatus": "complete",
+        "translationRu": "ввести, внедрить",
+        "synonym": "wdrożyć",
+        "example": "Firma wprowadziła nowe zasady.",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "dopiero",
+        "polish": "Dopiero",
+        "aiStatus": "complete",
+        "synonym": "tylko",
+        "example": "Dopiero kiedy Gabriela skończyła cztery lata",
+        "translationRu": "только (что), лишь",
+        "firstSeenAt": "2026-07-17"
       }
     ],
     "grammarRule": {
