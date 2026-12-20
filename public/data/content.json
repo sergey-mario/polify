@@ -1,97 +1,93 @@
 {
-  "generatedAt": "2026-12-19T09:50:36.407Z",
+  "generatedAt": "2026-12-20T09:53:36.799Z",
   "dailyPractice": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "words": [
       {
-        "id": "przystowac-sie",
-        "polish": "przystować się",
-        "aiStatus": "partial",
-        "translationRu": "приспосабливаться (опечатка от przystosować się)",
-        "synonym": "dostosować się",
-        "example": "Trudno mi się przystosować do nowego miejsca.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "wydarzyc-sie",
-        "polish": "wydarzyć się",
+        "id": "dotknac-sie",
+        "polish": "dotknąć się",
         "aiStatus": "complete",
-        "translationRu": "произойти",
-        "synonym": "zdarzyć się",
-        "example": "Coś dziwnego się wydarzyło.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "teto",
-        "polish": "tęto",
-        "aiStatus": "partial",
-        "translationRu": "пульс (опечатка от tętno)",
-        "synonym": "puls",
-        "example": "Po biegu jego tętno było bardzo szybkie.",
+        "translationRu": "коснуться (себя)",
+        "synonym": "stykać się",
+        "example": "Dotknąłem się w czoło, sprawdzając czy mam gorączkę.",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "zakrywac",
-        "polish": "zakrywać",
+        "id": "przytyla-kilka-kilo",
+        "polish": "Przytyła kilka kilo",
         "aiStatus": "complete",
-        "translationRu": "закрывать, накрывать (несов. вид)",
-        "synonym": "przykrywać",
-        "example": "Zakrywam usta podczas kaszlu.",
+        "translationRu": "Она поправилась на несколько кило",
+        "synonym": "Utyła kilka kilo",
+        "example": "Po świętach przytyła kilka kilo.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "na-gorze",
+        "polish": "na górze",
+        "aiStatus": "complete",
+        "translationRu": "наверху",
+        "synonym": "u góry",
+        "example": "Sypialnia jest na górze.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "o-tym-bylo-glosno",
+        "polish": "o tym było głośno",
+        "aiStatus": "complete",
+        "translationRu": "об этом много говорили, это стало известно (буквально: было 'громко')",
+        "example": "O tej sprawie było głośno w mediach.",
         "firstSeenAt": "2026-08-22"
       },
       {
-        "id": "niezbedne",
-        "polish": "niezbędne",
-        "aiStatus": "complete",
-        "translationRu": "необходимые, незаменимые",
-        "synonym": "konieczne",
-        "example": "Woda jest niezbędna do życia.",
-        "firstSeenAt": "2026-05-02"
+        "id": "zalet",
+        "polish": "zalet",
+        "aiStatus": "partial",
+        "translationRu": "достоинств, преимуществ (род. п. мн. ч. от zaleta)",
+        "example": "To urządzenie ma wiele zalet.",
+        "firstSeenAt": "2026-08-22"
       },
       {
-        "id": "ciezko-trafic-na-cos-wartosciowego",
-        "polish": "ciężko trafić na coś wartościowego",
+        "id": "ekspozycja",
+        "polish": "ekspozycja",
         "aiStatus": "complete",
-        "translationRu": "трудно наткнуться на что-то ценное",
-        "synonym": "trudno znaleźć coś wartościowego",
-        "example": "W internecie ciężko trafić na coś naprawdę wartościowego.",
+        "synonym": "wystawa",
+        "translationRu": "экспозиция",
+        "example": "Ekspozycja trwa do końca miesiąca.",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "sagac",
+        "polish": "śągać",
+        "aiStatus": "complete",
+        "translationRu": "доставать, достигать (опечатка от sięgać)",
+        "synonym": "docierać",
+        "example": "Nie mogę sięgać tak wysoko.",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "sa-rozni-autorzy-i-autorki",
+        "polish": "są różni autorzy i autorki",
+        "aiStatus": "complete",
+        "translationRu": "есть разные авторы и авторши (мужского и женского рода)",
+        "example": "W tej antologii są różni autorzy i autorki.",
         "firstSeenAt": "2026-09-09"
       },
       {
-        "id": "hodowac",
-        "polish": "hodować",
+        "id": "natychmiast-3",
+        "polish": "natychmiast",
         "aiStatus": "complete",
-        "synonym": "hodaować kwiaty",
-        "translationRu": "разводить, выращивать (растения, животных)",
-        "example": "Moi dziadkowie hodują kury i krowy.",
+        "translationRu": "немедленно, сразу",
+        "synonym": "od razu",
+        "example": "natychmiast wstali z kanapy",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "slup",
-        "polish": "słup",
+        "id": "biedronka",
+        "polish": "biedronka",
         "aiStatus": "complete",
-        "translationRu": "столб",
-        "synonym": "słupek",
-        "example": "Samochód uderzył w słup.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "wprowadzic",
-        "polish": "wprowadzić",
-        "aiStatus": "complete",
-        "translationRu": "ввести, внедрить",
-        "synonym": "wdrożyć",
-        "example": "Firma wprowadziła nowe zasady.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "dopiero",
-        "polish": "Dopiero",
-        "aiStatus": "complete",
-        "synonym": "tylko",
-        "example": "Dopiero kiedy Gabriela skończyła cztery lata",
-        "translationRu": "только (что), лишь",
-        "firstSeenAt": "2026-07-17"
+        "translationRu": "божья коровка",
+        "example": "Biedronka usiadła na liściu.",
+        "firstSeenAt": "2026-08-22"
       }
     ],
     "grammarRule": {
