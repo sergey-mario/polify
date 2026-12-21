@@ -1,92 +1,94 @@
 {
-  "generatedAt": "2026-12-20T09:53:36.799Z",
+  "generatedAt": "2026-12-21T11:29:01.105Z",
   "dailyPractice": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "words": [
       {
-        "id": "dotknac-sie",
-        "polish": "dotknąć się",
+        "id": "oszczednosci",
+        "polish": "oszczędności",
         "aiStatus": "complete",
-        "translationRu": "коснуться (себя)",
-        "synonym": "stykać się",
-        "example": "Dotknąłem się w czoło, sprawdzając czy mam gorączkę.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "przytyla-kilka-kilo",
-        "polish": "Przytyła kilka kilo",
-        "aiStatus": "complete",
-        "translationRu": "Она поправилась на несколько кило",
-        "synonym": "Utyła kilka kilo",
-        "example": "Po świętach przytyła kilka kilo.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "na-gorze",
-        "polish": "na górze",
-        "aiStatus": "complete",
-        "translationRu": "наверху",
-        "synonym": "u góry",
-        "example": "Sypialnia jest na górze.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "o-tym-bylo-glosno",
-        "polish": "o tym było głośno",
-        "aiStatus": "complete",
-        "translationRu": "об этом много говорили, это стало известно (буквально: было 'громко')",
-        "example": "O tej sprawie było głośno w mediach.",
+        "translationRu": "сбережения",
+        "synonym": "odłożone pieniądze",
+        "example": "Mam trochę oszczędności na koncie.",
         "firstSeenAt": "2026-08-22"
       },
       {
-        "id": "zalet",
-        "polish": "zalet",
+        "id": "ciemniec",
+        "polish": "ciemnieć",
+        "aiStatus": "complete",
+        "translationRu": "темнеть",
+        "synonym": "mrocznieć",
+        "example": "Niebo zaczęło ciemnieć.",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "trafic",
+        "polish": "trafić",
+        "aiStatus": "complete",
+        "synonym": "trafiać",
+        "translationRu": "попасть",
+        "example": "Trafiłem strzałą prosto w cel.",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "nie-plynnie",
+        "polish": "nie płynnie",
+        "aiStatus": "complete",
+        "translationRu": "не бегло",
+        "synonym": "z trudem",
+        "example": "Mówię po polsku, ale nie płynnie.",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "kojarzyc",
+        "polish": "kojarzyć",
+        "aiStatus": "complete",
+        "translationRu": "ассоциировать, связывать (мысленно)",
+        "synonym": "łączyć mentalnie",
+        "example": "Z czym kojarzy ci się Polska?",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "ranking",
+        "polish": "ranking",
+        "aiStatus": "complete",
+        "translationRu": "рейтинг",
+        "synonym": "klasyfikacja",
+        "example": "Ta uczelnia zajęła wysokie miejsce w rankingu.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "prestiz",
+        "polish": "prestiż",
+        "aiStatus": "complete",
+        "translationRu": "престиж",
+        "synonym": "renoma",
+        "example": "Praca w tej firmie ma duży prestiż.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "zadnego",
+        "polish": "żadnego",
         "aiStatus": "partial",
-        "translationRu": "достоинств, преимуществ (род. п. мн. ч. от zaleta)",
-        "example": "To urządzenie ma wiele zalet.",
-        "firstSeenAt": "2026-08-22"
-      },
-      {
-        "id": "ekspozycja",
-        "polish": "ekspozycja",
-        "aiStatus": "complete",
-        "synonym": "wystawa",
-        "translationRu": "экспозиция",
-        "example": "Ekspozycja trwa do końca miesiąca.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "sagac",
-        "polish": "śągać",
-        "aiStatus": "complete",
-        "translationRu": "доставать, достигать (опечатка от sięgać)",
-        "synonym": "docierać",
-        "example": "Nie mogę sięgać tak wysoko.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "sa-rozni-autorzy-i-autorki",
-        "polish": "są różni autorzy i autorki",
-        "aiStatus": "complete",
-        "translationRu": "есть разные авторы и авторши (мужского и женского рода)",
-        "example": "W tej antologii są różni autorzy i autorki.",
-        "firstSeenAt": "2026-09-09"
-      },
-      {
-        "id": "natychmiast-3",
-        "polish": "natychmiast",
-        "aiStatus": "complete",
-        "translationRu": "немедленно, сразу",
-        "synonym": "od razu",
-        "example": "natychmiast wstali z kanapy",
+        "translationRu": "никакого (род. падеж от żaden)",
+        "example": "Nie mam żadnego pomysłu.",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "biedronka",
-        "polish": "biedronka",
+        "id": "jest",
+        "polish": "jest",
+        "aiStatus": "partial",
+        "translationRu": "есть, является (3 л. ед.)",
+        "example": "On jest lekarzem.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "pobor-do-wojska",
+        "polish": "pobór do wojska",
         "aiStatus": "complete",
-        "translationRu": "божья коровка",
-        "example": "Biedronka usiadła na liściu.",
+        "translationRu": "призыв на военную службу, набор в армию",
+        "synonym": "powołanie do wojska",
+        "example": "Pobór do wojska w tym kraju jest obowiązkowy dla mężczyzn.",
         "firstSeenAt": "2026-08-22"
       }
     ],
