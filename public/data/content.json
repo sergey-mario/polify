@@ -1,95 +1,95 @@
 {
-  "generatedAt": "2026-12-21T11:29:01.105Z",
+  "generatedAt": "2026-12-22T10:58:10.651Z",
   "dailyPractice": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "words": [
       {
-        "id": "oszczednosci",
-        "polish": "oszczędności",
+        "id": "wyswietlenie",
+        "polish": "wyświetlenie",
         "aiStatus": "complete",
-        "translationRu": "сбережения",
-        "synonym": "odłożone pieniądze",
-        "example": "Mam trochę oszczędności na koncie.",
+        "translationRu": "просмотр, отображение",
+        "synonym": "odsłona",
+        "example": "Film ma milion wyświetleń.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "w-tej-ksiazce-nie-w-tej-ksiazkie",
+        "polish": "w tej książce - nie w tej książkie",
+        "aiStatus": "partial",
+        "translationRu": "в этой книге (не «w tej książkie» — правильно «książce»)",
+        "example": "W tej książce jest wiele ciekawych historii.",
+        "firstSeenAt": "2026-09-09"
+      },
+      {
+        "id": "przytulnie",
+        "polish": "przytulnie",
+        "aiStatus": "complete",
+        "translationRu": "уютно",
+        "synonym": "swojsko",
+        "example": "W tym pokoju jest przytulnie.",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "wlasciciel",
+        "polish": "właściciel",
+        "aiStatus": "complete",
+        "translationRu": "владелец",
+        "synonym": "posiadacz",
+        "example": "Jest właścicielem małej kawiarni.",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "teksty-one-sa-krotkie-nie-oni-sa-krotkie",
+        "polish": "teksty - one są krótkie, nie oni są krótkie",
+        "aiStatus": "partial",
+        "translationRu": "тексты — они короткие (для неличных сущ. мн.ч. используется «one», не «oni»)",
+        "example": "Te teksty są krótkie i łatwe do zrozumienia.",
+        "firstSeenAt": "2026-09-09"
+      },
+      {
+        "id": "mit",
+        "polish": "mit",
+        "aiStatus": "complete",
+        "translationRu": "миф",
+        "synonym": "legenda",
+        "example": "To tylko mit, nie prawda.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "bardziej",
+        "polish": "bardziej",
+        "aiStatus": "complete",
+        "synonym": "lepiej",
+        "translationRu": "более, больше (сравнительная степень)",
+        "example": "To jest bardziej skomplikowane, niż myślałem.",
         "firstSeenAt": "2026-08-22"
       },
       {
-        "id": "ciemniec",
-        "polish": "ciemnieć",
+        "id": "zapas",
+        "polish": "zapas",
         "aiStatus": "complete",
-        "translationRu": "темнеть",
-        "synonym": "mrocznieć",
-        "example": "Niebo zaczęło ciemnieć.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "trafic",
-        "polish": "trafić",
-        "aiStatus": "complete",
-        "synonym": "trafiać",
-        "translationRu": "попасть",
-        "example": "Trafiłem strzałą prosto w cel.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "nie-plynnie",
-        "polish": "nie płynnie",
-        "aiStatus": "complete",
-        "translationRu": "не бегло",
-        "synonym": "z trudem",
-        "example": "Mówię po polsku, ale nie płynnie.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "kojarzyc",
-        "polish": "kojarzyć",
-        "aiStatus": "complete",
-        "translationRu": "ассоциировать, связывать (мысленно)",
-        "synonym": "łączyć mentalnie",
-        "example": "Z czym kojarzy ci się Polska?",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "ranking",
-        "polish": "ranking",
-        "aiStatus": "complete",
-        "translationRu": "рейтинг",
-        "synonym": "klasyfikacja",
-        "example": "Ta uczelnia zajęła wysokie miejsce w rankingu.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "prestiz",
-        "polish": "prestiż",
-        "aiStatus": "complete",
-        "translationRu": "престиж",
-        "synonym": "renoma",
-        "example": "Praca w tej firmie ma duży prestiż.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "zadnego",
-        "polish": "żadnego",
-        "aiStatus": "partial",
-        "translationRu": "никакого (род. падеж от żaden)",
-        "example": "Nie mam żadnego pomysłu.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "jest",
-        "polish": "jest",
-        "aiStatus": "partial",
-        "translationRu": "есть, является (3 л. ед.)",
-        "example": "On jest lekarzem.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "pobor-do-wojska",
-        "polish": "pobór do wojska",
-        "aiStatus": "complete",
-        "translationRu": "призыв на военную службу, набор в армию",
-        "synonym": "powołanie do wojska",
-        "example": "Pobór do wojska w tym kraju jest obowiązkowy dla mężczyzn.",
+        "translationRu": "запас",
+        "synonym": "rezerwa",
+        "example": "Mamy duży zapas jedzenia na zimę.",
         "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "pierwszej-potrzeby",
+        "polish": "pierwszej potrzeby",
+        "aiStatus": "partial",
+        "translationRu": "первой необходимости",
+        "synonym": "podstawowej potrzeby",
+        "example": "To są towary pierwszej potrzeby.",
+        "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "pojsc-z-torbami",
+        "polish": "pójść z torbami",
+        "aiStatus": "complete",
+        "synonym": "stracić wszystko",
+        "example": "Prowadzić firmę źle i szybko pójść z torbami",
+        "translationRu": "разориться (идиома, букв. 'уйти с сумками')",
+        "firstSeenAt": "2026-05-02"
       }
     ],
     "grammarRule": {
