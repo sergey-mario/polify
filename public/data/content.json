@@ -1,94 +1,92 @@
 {
-  "generatedAt": "2026-12-22T10:58:10.651Z",
+  "generatedAt": "2026-12-23T11:07:59.186Z",
   "dailyPractice": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "words": [
       {
-        "id": "wyswietlenie",
-        "polish": "wyświetlenie",
+        "id": "wojewodztwo",
+        "polish": "województwo",
         "aiStatus": "complete",
-        "translationRu": "просмотр, отображение",
-        "synonym": "odsłona",
-        "example": "Film ma milion wyświetleń.",
+        "translationRu": "воеводство (административная единица в Польше)",
+        "example": "Mieszkam w województwie mazowieckim.",
+        "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "trzymac-kciuki",
+        "polish": "Trzymać kciuki",
+        "aiStatus": "complete",
+        "translationRu": "держать кулачки, желать удачи (идиома)",
+        "example": "Będę trzymać kciuki za twój egzamin.",
+        "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "koszary",
+        "polish": "koszary",
+        "aiStatus": "complete",
+        "synonym": "Żołnierze mieszkają w koszarach.",
+        "translationRu": "казармы",
+        "example": "Żołnierze wrócili do koszar po ćwiczeniach.",
+        "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "cecha",
+        "polish": "cecha",
+        "aiStatus": "complete",
+        "translationRu": "черта, особенность",
+        "synonym": "właściwość",
+        "example": "Cierpliwość to ważna cecha charakteru.",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "w-tej-ksiazce-nie-w-tej-ksiazkie",
-        "polish": "w tej książce - nie w tej książkie",
-        "aiStatus": "partial",
-        "translationRu": "в этой книге (не «w tej książkie» — правильно «książce»)",
-        "example": "W tej książce jest wiele ciekawych historii.",
-        "firstSeenAt": "2026-09-09"
-      },
-      {
-        "id": "przytulnie",
-        "polish": "przytulnie",
+        "id": "prawie",
+        "polish": "prawie",
         "aiStatus": "complete",
-        "translationRu": "уютно",
-        "synonym": "swojsko",
-        "example": "W tym pokoju jest przytulnie.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "wlasciciel",
-        "polish": "właściciel",
-        "aiStatus": "complete",
-        "translationRu": "владелец",
-        "synonym": "posiadacz",
-        "example": "Jest właścicielem małej kawiarni.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "teksty-one-sa-krotkie-nie-oni-sa-krotkie",
-        "polish": "teksty - one są krótkie, nie oni są krótkie",
-        "aiStatus": "partial",
-        "translationRu": "тексты — они короткие (для неличных сущ. мн.ч. используется «one», не «oni»)",
-        "example": "Te teksty są krótkie i łatwe do zrozumienia.",
-        "firstSeenAt": "2026-09-09"
-      },
-      {
-        "id": "mit",
-        "polish": "mit",
-        "aiStatus": "complete",
-        "translationRu": "миф",
-        "synonym": "legenda",
-        "example": "To tylko mit, nie prawda.",
+        "translationRu": "почти",
+        "synonym": "niemal",
+        "example": "Prawie zapomniałem.",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "bardziej",
-        "polish": "bardziej",
+        "id": "wydarzenie-2",
+        "polish": "wydarzenie",
         "aiStatus": "complete",
-        "synonym": "lepiej",
-        "translationRu": "более, больше (сравнительная степень)",
-        "example": "To jest bardziej skomplikowane, niż myślałem.",
-        "firstSeenAt": "2026-08-22"
+        "translationRu": "событие",
+        "synonym": "zdarzenie",
+        "example": "To było ważne wydarzenie kulturalne.",
+        "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "zapas",
-        "polish": "zapas",
-        "aiStatus": "complete",
-        "translationRu": "запас",
-        "synonym": "rezerwa",
-        "example": "Mamy duży zapas jedzenia na zimę.",
-        "firstSeenAt": "2026-08-22"
-      },
-      {
-        "id": "pierwszej-potrzeby",
-        "polish": "pierwszej potrzeby",
+        "id": "system-on-2",
+        "polish": "system - on",
         "aiStatus": "partial",
-        "translationRu": "первой необходимости",
-        "synonym": "podstawowej potrzeby",
-        "example": "To są towary pierwszej potrzeby.",
+        "synonym": "fajny system",
+        "translationRu": "система (он, грам. род)",
+        "example": "System działa bez zarzutu.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "przecietnie",
+        "polish": "przeciętnie",
+        "aiStatus": "complete",
+        "translationRu": "в среднем, посредственно",
+        "synonym": "średnio",
+        "example": "Przeciętnie zarabia dwa tysiące złotych.",
         "firstSeenAt": "2026-08-22"
       },
       {
-        "id": "pojsc-z-torbami",
-        "polish": "pójść z torbami",
-        "aiStatus": "complete",
-        "synonym": "stracić wszystko",
-        "example": "Prowadzić firmę źle i szybko pójść z torbami",
-        "translationRu": "разориться (идиома, букв. 'уйти с сумками')",
+        "id": "w-przyszlym",
+        "polish": "w przyszłym",
+        "aiStatus": "partial",
+        "translationRu": "в будущем (обрывок, напр. w przyszłym roku)",
+        "example": "W przyszłym roku planujemy ślub.",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "otwartym",
+        "polish": "otwartym",
+        "aiStatus": "partial",
+        "translationRu": "открытым (твор. падеж от otwarty)",
+        "example": "Rozmawialiśmy szczerym, otwartym tonem.",
         "firstSeenAt": "2026-05-02"
       }
     ],
