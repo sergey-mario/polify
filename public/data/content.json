@@ -1,92 +1,94 @@
 {
-  "generatedAt": "2026-12-23T11:07:59.186Z",
+  "generatedAt": "2026-12-24T11:08:51.163Z",
   "dailyPractice": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "words": [
       {
-        "id": "wojewodztwo",
-        "polish": "województwo",
+        "id": "potrafili-drwic",
+        "polish": "Potrafili drwić",
         "aiStatus": "complete",
-        "translationRu": "воеводство (административная единица в Польше)",
-        "example": "Mieszkam w województwie mazowieckim.",
+        "translationRu": "они умели насмехаться, издеваться (словесно)",
+        "synonym": "naśmiewać się",
+        "example": "Potrafili drwić z każdego, kto się różnił.",
         "firstSeenAt": "2026-08-22"
       },
       {
-        "id": "trzymac-kciuki",
-        "polish": "Trzymać kciuki",
+        "id": "wbrew-pozorom",
+        "polish": "wbrew pozorom",
         "aiStatus": "complete",
-        "translationRu": "держать кулачки, желать удачи (идиома)",
-        "example": "Będę trzymać kciuki za twój egzamin.",
+        "translationRu": "несмотря на видимость, на самом деле",
+        "synonym": "w rzeczywistości",
+        "example": "Wbrew pozorom, to nie było trudne.",
         "firstSeenAt": "2026-08-22"
       },
       {
-        "id": "koszary",
-        "polish": "koszary",
+        "id": "przystosowac-sie",
+        "polish": "przystosować się",
         "aiStatus": "complete",
-        "synonym": "Żołnierze mieszkają w koszarach.",
-        "translationRu": "казармы",
-        "example": "Żołnierze wrócili do koszar po ćwiczeniach.",
-        "firstSeenAt": "2026-08-22"
-      },
-      {
-        "id": "cecha",
-        "polish": "cecha",
-        "aiStatus": "complete",
-        "translationRu": "черта, особенность",
-        "synonym": "właściwość",
-        "example": "Cierpliwość to ważna cecha charakteru.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "prawie",
-        "polish": "prawie",
-        "aiStatus": "complete",
-        "translationRu": "почти",
-        "synonym": "niemal",
-        "example": "Prawie zapomniałem.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "wydarzenie-2",
-        "polish": "wydarzenie",
-        "aiStatus": "complete",
-        "translationRu": "событие",
-        "synonym": "zdarzenie",
-        "example": "To było ważne wydarzenie kulturalne.",
+        "translationRu": "приспособиться",
+        "synonym": "zaadaptować się",
+        "example": "Musiałem się przystosować do nowych warunków.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "system-on-2",
-        "polish": "system - on",
-        "aiStatus": "partial",
-        "synonym": "fajny system",
-        "translationRu": "система (он, грам. род)",
-        "example": "System działa bez zarzutu.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "przecietnie",
-        "polish": "przeciętnie",
+        "id": "znac-jezyk",
+        "polish": "znac język",
         "aiStatus": "complete",
-        "translationRu": "в среднем, посредственно",
-        "synonym": "średnio",
-        "example": "Przeciętnie zarabia dwa tysiące złotych.",
-        "firstSeenAt": "2026-08-22"
-      },
-      {
-        "id": "w-przyszlym",
-        "polish": "w przyszłym",
-        "aiStatus": "partial",
-        "translationRu": "в будущем (обрывок, напр. w przyszłym roku)",
-        "example": "W przyszłym roku planujemy ślub.",
+        "translationRu": "знать язык (опечатка от znać)",
+        "synonym": "posługiwać się językiem",
+        "example": "Warto znać przynajmniej jeden język obcy.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "otwartym",
-        "polish": "otwartym",
+        "id": "prestiz",
+        "polish": "prestiż",
+        "aiStatus": "complete",
+        "translationRu": "престиж",
+        "synonym": "renoma",
+        "example": "Praca w tej firmie ma duży prestiż.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "zrobic-kolacje-nie-ugotowac",
+        "polish": "zrobić kolację (nie ugotować)",
         "aiStatus": "partial",
-        "translationRu": "открытым (твор. падеж от otwarty)",
-        "example": "Rozmawialiśmy szczerym, otwartym tonem.",
+        "translationRu": "приготовить/сделать ужин (не 'ugotować' — 'сварить'; ужин не всегда варят)",
+        "example": "Zrobię dziś kolację dla całej rodziny.",
+        "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "wynalezc",
+        "polish": "wynależć",
+        "aiStatus": "complete",
+        "translationRu": "изобрести (опечатка от wynaleźć)",
+        "synonym": "stworzyć",
+        "example": "Kto wynalazł telefon?",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "wyrobnik",
+        "polish": "wyrobnik",
+        "aiStatus": "complete",
+        "translationRu": "поденщик",
+        "synonym": "robotnik dniówkowy",
+        "example": "Dawniej wyrobnicy pracowali za grosze.",
+        "firstSeenAt": "2026-11-05"
+      },
+      {
+        "id": "odwalic-kawal-dobrej-robot",
+        "polish": "Odwalić kawał dobrej robot",
+        "aiStatus": "partial",
+        "translationRu": "сделать большую, хорошую работу (разг. идиома; опечатка: должно быть roboty)",
+        "example": "Zespół odwalił kawał dobrej roboty przy tym projekcie.",
+        "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "zakupy-impulsywne",
+        "polish": "zakupy impulsywne",
+        "aiStatus": "complete",
+        "translationRu": "импульсивные покупки",
+        "synonym": "nieprzemyślane zakupy",
+        "example": "Zakupy impulsywne często prowadzą do niepotrzebnych wydatków.",
         "firstSeenAt": "2026-05-02"
       }
     ],
