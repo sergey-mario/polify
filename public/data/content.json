@@ -1,95 +1,93 @@
 {
-  "generatedAt": "2026-12-24T11:08:51.163Z",
+  "generatedAt": "2026-12-25T11:17:56.377Z",
   "dailyPractice": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "words": [
       {
-        "id": "potrafili-drwic",
-        "polish": "Potrafili drwić",
+        "id": "dotykac-sie",
+        "polish": "dotykać się",
         "aiStatus": "complete",
-        "translationRu": "они умели насмехаться, издеваться (словесно)",
-        "synonym": "naśmiewać się",
-        "example": "Potrafili drwić z każdego, kto się różnił.",
-        "firstSeenAt": "2026-08-22"
-      },
-      {
-        "id": "wbrew-pozorom",
-        "polish": "wbrew pozorom",
-        "aiStatus": "complete",
-        "translationRu": "несмотря на видимость, на самом деле",
-        "synonym": "w rzeczywistości",
-        "example": "Wbrew pozorom, to nie było trudne.",
-        "firstSeenAt": "2026-08-22"
-      },
-      {
-        "id": "przystosowac-sie",
-        "polish": "przystosować się",
-        "aiStatus": "complete",
-        "translationRu": "приспособиться",
-        "synonym": "zaadaptować się",
-        "example": "Musiałem się przystosować do nowych warunków.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "znac-jezyk",
-        "polish": "znac język",
-        "aiStatus": "complete",
-        "translationRu": "знать язык (опечатка от znać)",
-        "synonym": "posługiwać się językiem",
-        "example": "Warto znać przynajmniej jeden język obcy.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "prestiz",
-        "polish": "prestiż",
-        "aiStatus": "complete",
-        "translationRu": "престиж",
-        "synonym": "renoma",
-        "example": "Praca w tej firmie ma duży prestiż.",
+        "translationRu": "касаться (друг друга)",
+        "example": "Zakochani często dotykają się delikatnie.",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "zrobic-kolacje-nie-ugotowac",
-        "polish": "zrobić kolację (nie ugotować)",
+        "id": "ci-ludzie",
+        "polish": "ci ludzie",
         "aiStatus": "partial",
-        "translationRu": "приготовить/сделать ужин (не 'ugotować' — 'сварить'; ужин не всегда варят)",
-        "example": "Zrobię dziś kolację dla całej rodziny.",
-        "firstSeenAt": "2026-08-22"
+        "translationRu": "эти люди",
+        "example": "Ci ludzie zawsze mi pomagają.",
+        "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "wynalezc",
-        "polish": "wynależć",
+        "id": "nawet",
+        "polish": "nawet",
         "aiStatus": "complete",
-        "translationRu": "изобрести (опечатка от wynaleźć)",
-        "synonym": "stworzyć",
-        "example": "Kto wynalazł telefon?",
+        "translationRu": "даже",
+        "synonym": "wręcz",
+        "example": "Nawet ja tego nie rozumiem.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "zapoznac-sie",
+        "polish": "zapoznać się",
+        "aiStatus": "complete",
+        "translationRu": "ознакомиться",
+        "synonym": "poznać",
+        "example": "Proszę zapoznać się z regulaminem.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "wyrobnik",
-        "polish": "wyrobnik",
+        "id": "przykro",
+        "polish": "przykro",
         "aiStatus": "complete",
-        "translationRu": "поденщик",
-        "synonym": "robotnik dniówkowy",
-        "example": "Dawniej wyrobnicy pracowali za grosze.",
-        "firstSeenAt": "2026-11-05"
-      },
-      {
-        "id": "odwalic-kawal-dobrej-robot",
-        "polish": "Odwalić kawał dobrej robot",
-        "aiStatus": "partial",
-        "translationRu": "сделать большую, хорошую работу (разг. идиома; опечатка: должно быть roboty)",
-        "example": "Zespół odwalił kawał dobrej roboty przy tym projekcie.",
+        "translationRu": "жаль, неприятно",
+        "synonym": "niemiło",
+        "example": "Przykro mi, że musisz jechać sam.",
         "firstSeenAt": "2026-08-22"
       },
       {
-        "id": "zakupy-impulsywne",
-        "polish": "zakupy impulsywne",
+        "id": "przedstawic",
+        "polish": "przedstawić",
         "aiStatus": "complete",
-        "translationRu": "импульсивные покупки",
-        "synonym": "nieprzemyślane zakupy",
-        "example": "Zakupy impulsywne często prowadzą do niepotrzebnych wydatków.",
+        "synonym": "zaprezentować",
+        "translationRu": "представить (кого-то/что-то)",
+        "example": "Przedstawiam ci moją siostrę.",
         "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "fektywny",
+        "polish": "fektywny",
+        "aiStatus": "partial",
+        "translationRu": "эффективный (опечатка: правильно efektywny)",
+        "example": "To bardzo efektywny sposób nauki.",
+        "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "motyl",
+        "polish": "motyl",
+        "aiStatus": "complete",
+        "translationRu": "бабочка",
+        "example": "Motyl usiadł na kolorowym kwiatku.",
+        "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "oszczednosci",
+        "polish": "oszczędności",
+        "aiStatus": "complete",
+        "translationRu": "сбережения",
+        "synonym": "odłożone pieniądze",
+        "example": "Mam trochę oszczędności na koncie.",
+        "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "zwracac",
+        "polish": "zwracać",
+        "aiStatus": "complete",
+        "translationRu": "возвращать",
+        "synonym": "oddawać",
+        "example": "Musisz zwrócić tę książkę do biblioteki.",
+        "firstSeenAt": "2026-07-17"
       }
     ],
     "grammarRule": {
