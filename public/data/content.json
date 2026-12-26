@@ -1,92 +1,96 @@
 {
-  "generatedAt": "2026-12-25T11:17:56.377Z",
+  "generatedAt": "2026-12-26T10:47:39.100Z",
   "dailyPractice": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "words": [
       {
-        "id": "dotykac-sie",
-        "polish": "dotykać się",
+        "id": "wywierac",
+        "polish": "wywierać",
         "aiStatus": "complete",
-        "translationRu": "касаться (друг друга)",
-        "example": "Zakochani często dotykają się delikatnie.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "ci-ludzie",
-        "polish": "ci ludzie",
-        "aiStatus": "partial",
-        "translationRu": "эти люди",
-        "example": "Ci ludzie zawsze mi pomagają.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "nawet",
-        "polish": "nawet",
-        "aiStatus": "complete",
-        "translationRu": "даже",
-        "synonym": "wręcz",
-        "example": "Nawet ja tego nie rozumiem.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "zapoznac-sie",
-        "polish": "zapoznać się",
-        "aiStatus": "complete",
-        "translationRu": "ознакомиться",
-        "synonym": "poznać",
-        "example": "Proszę zapoznać się z regulaminem.",
+        "synonym": "wpływać",
+        "translationRu": "оказывать (влияние)",
+        "example": "Media wywierają duży wpływ na ludzi.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "przykro",
-        "polish": "przykro",
+        "id": "nie-wypada",
+        "polish": "nie wypada",
         "aiStatus": "complete",
-        "translationRu": "жаль, неприятно",
-        "synonym": "niemiło",
-        "example": "Przykro mi, że musisz jechać sam.",
-        "firstSeenAt": "2026-08-22"
+        "translationRu": "неприлично, не подобает",
+        "synonym": "nie uchodzi",
+        "example": "Nie wypada mówić o pieniądzach przy stole.",
+        "firstSeenAt": "2026-09-09"
       },
       {
-        "id": "przedstawic",
-        "polish": "przedstawić",
+        "id": "oburzeni",
+        "polish": "oburzeni",
         "aiStatus": "complete",
-        "synonym": "zaprezentować",
-        "translationRu": "представить (кого-то/что-то)",
-        "example": "Przedstawiam ci moją siostrę.",
+        "translationRu": "возмущённые",
+        "synonym": "wściekli",
+        "example": "Byli oburzeni tą decyzją.",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "teto",
+        "polish": "tęto",
+        "aiStatus": "partial",
+        "translationRu": "пульс (опечатка от tętno)",
+        "synonym": "puls",
+        "example": "Po biegu jego tętno było bardzo szybkie.",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "fektywny",
-        "polish": "fektywny",
-        "aiStatus": "partial",
-        "translationRu": "эффективный (опечатка: правильно efektywny)",
-        "example": "To bardzo efektywny sposób nauki.",
+        "id": "trafny",
+        "polish": "trafny",
+        "aiStatus": "complete",
+        "synonym": "dokładny",
+        "example": "trafne zdanie, trafna uwaga",
+        "translationRu": "меткий, точный",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "wydarzenie-2",
+        "polish": "wydarzenie",
+        "aiStatus": "complete",
+        "translationRu": "событие",
+        "synonym": "zdarzenie",
+        "example": "To było ważne wydarzenie kulturalne.",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "wiecej-czasu",
+        "polish": "więcej czasu",
+        "aiStatus": "complete",
+        "translationRu": "больше времени",
+        "synonym": "dodatkowy czas",
+        "example": "Potrzebuję więcej czasu.",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "boisko",
+        "polish": "boisko",
+        "aiStatus": "complete",
+        "translationRu": "спортивная площадка, стадион",
+        "synonym": "stadion",
+        "example": "Dzieci grały w piłkę na boisku.",
         "firstSeenAt": "2026-08-22"
       },
       {
-        "id": "motyl",
-        "polish": "motyl",
+        "id": "przy-ladzie",
+        "polish": "przy ladzie",
         "aiStatus": "complete",
-        "translationRu": "бабочка",
-        "example": "Motyl usiadł na kolorowym kwiatku.",
-        "firstSeenAt": "2026-08-22"
+        "translationRu": "у прилавка (опечатка от lada)",
+        "synonym": "przy kontuarze",
+        "example": "Stałem przy ladzie i czekałem na kawę.",
+        "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "oszczednosci",
-        "polish": "oszczędności",
+        "id": "zazdrosc",
+        "polish": "zazdrość",
         "aiStatus": "complete",
-        "translationRu": "сбережения",
-        "synonym": "odłożone pieniądze",
-        "example": "Mam trochę oszczędności na koncie.",
-        "firstSeenAt": "2026-08-22"
-      },
-      {
-        "id": "zwracac",
-        "polish": "zwracać",
-        "aiStatus": "complete",
-        "translationRu": "возвращать",
-        "synonym": "oddawać",
-        "example": "Musisz zwrócić tę książkę do biblioteki.",
+        "translationRu": "зависть, ревность",
+        "synonym": "zawiść",
+        "example": "Poczuła zazdrość, widząc jej sukces.",
         "firstSeenAt": "2026-07-17"
       }
     ],
