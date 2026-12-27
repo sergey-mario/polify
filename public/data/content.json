@@ -1,97 +1,97 @@
 {
-  "generatedAt": "2026-12-26T10:47:39.100Z",
+  "generatedAt": "2026-12-27T10:56:01.949Z",
   "dailyPractice": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "words": [
       {
-        "id": "wywierac",
-        "polish": "wywierać",
+        "id": "zwracac-sie",
+        "polish": "zwracać się",
         "aiStatus": "complete",
-        "synonym": "wpływać",
-        "translationRu": "оказывать (влияние)",
-        "example": "Media wywierają duży wpływ na ludzi.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "nie-wypada",
-        "polish": "nie wypada",
-        "aiStatus": "complete",
-        "translationRu": "неприлично, не подобает",
-        "synonym": "nie uchodzi",
-        "example": "Nie wypada mówić o pieniądzach przy stole.",
-        "firstSeenAt": "2026-09-09"
-      },
-      {
-        "id": "oburzeni",
-        "polish": "oburzeni",
-        "aiStatus": "complete",
-        "translationRu": "возмущённые",
-        "synonym": "wściekli",
-        "example": "Byli oburzeni tą decyzją.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "teto",
-        "polish": "tęto",
-        "aiStatus": "partial",
-        "translationRu": "пульс (опечатка от tętno)",
-        "synonym": "puls",
-        "example": "Po biegu jego tętno było bardzo szybkie.",
+        "translationRu": "обращаться (к кому-то)",
+        "synonym": "kierować się (do kogoś)",
+        "example": "Zwracam się do Pana z prośbą.",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "trafny",
-        "polish": "trafny",
+        "id": "poped",
+        "polish": "popęd",
         "aiStatus": "complete",
-        "synonym": "dokładny",
-        "example": "trafne zdanie, trafna uwaga",
-        "translationRu": "меткий, точный",
+        "translationRu": "влечение, инстинкт, побуждение",
+        "synonym": "instynkt",
+        "example": "Popęd płciowy jest naturalną potrzebą.",
+        "firstSeenAt": "2026-11-05"
+      },
+      {
+        "id": "ujawnic",
+        "polish": "ujawnić",
+        "aiStatus": "complete",
+        "synonym": "wykryć",
+        "translationRu": "раскрыть, обнаружить",
+        "example": "Policja ujawniła nowe fakty.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "grupa-docelowa",
+        "polish": "grupa docelowa",
+        "aiStatus": "complete",
+        "translationRu": "целевая группа",
+        "synonym": "adresaci",
+        "example": "Młodzież jest naszą grupą docelową.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "wydarzenie-2",
-        "polish": "wydarzenie",
+        "id": "dobre-wyniki",
+        "polish": "dobre wyniki",
         "aiStatus": "complete",
-        "translationRu": "событие",
-        "synonym": "zdarzenie",
-        "example": "To było ważne wydarzenie kulturalne.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "wiecej-czasu",
-        "polish": "więcej czasu",
-        "aiStatus": "complete",
-        "translationRu": "больше времени",
-        "synonym": "dodatkowy czas",
-        "example": "Potrzebuję więcej czasu.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "boisko",
-        "polish": "boisko",
-        "aiStatus": "complete",
-        "translationRu": "спортивная площадка, стадион",
-        "synonym": "stadion",
-        "example": "Dzieci grały w piłkę na boisku.",
+        "translationRu": "хорошие результаты",
+        "synonym": "dobre rezultaty",
+        "example": "Uczniowie osiągnęli dobre wyniki na egzaminie.",
         "firstSeenAt": "2026-08-22"
       },
       {
-        "id": "przy-ladzie",
-        "polish": "przy ladzie",
+        "id": "przytulnie",
+        "polish": "przytulnie",
         "aiStatus": "complete",
-        "translationRu": "у прилавка (опечатка от lada)",
-        "synonym": "przy kontuarze",
-        "example": "Stałem przy ladzie i czekałem na kawę.",
+        "translationRu": "уютно",
+        "synonym": "swojsko",
+        "example": "W tym pokoju jest przytulnie.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "zazdrosc",
-        "polish": "zazdrość",
+        "id": "rozrozniania",
+        "polish": "rozróżniania",
         "aiStatus": "complete",
-        "translationRu": "зависть, ревность",
-        "synonym": "zawiść",
-        "example": "Poczuła zazdrość, widząc jej sukces.",
-        "firstSeenAt": "2026-07-17"
+        "translationRu": "различения (р.п. от rozróżnianie)",
+        "synonym": "odróżniania",
+        "example": "Uczymy się rozróżniania dobra i zła.",
+        "firstSeenAt": "2026-09-21"
+      },
+      {
+        "id": "oprawca",
+        "polish": "oprawca",
+        "aiStatus": "complete",
+        "translationRu": "мучитель, истязатель",
+        "synonym": "kat",
+        "example": "Ofiara rozpoznała swojego oprawcę.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "wiekszosc",
+        "polish": "większość",
+        "aiStatus": "complete",
+        "translationRu": "большинство",
+        "synonym": "przeważająca część",
+        "example": "Większość Polaków lubi pierogi.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "wtracic-sie",
+        "polish": "wtrącić się",
+        "aiStatus": "complete",
+        "synonym": "brać udział",
+        "example": "Do rozmowy wtrąciła się Beata",
+        "translationRu": "вмешаться (в разговор)",
+        "firstSeenAt": "2026-05-02"
       }
     ],
     "grammarRule": {
