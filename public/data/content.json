@@ -1,96 +1,93 @@
 {
-  "generatedAt": "2026-12-27T10:56:01.949Z",
+  "generatedAt": "2026-12-28T12:46:15.976Z",
   "dailyPractice": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "words": [
       {
-        "id": "zwracac-sie",
-        "polish": "zwracać się",
+        "id": "bardziej",
+        "polish": "bardziej",
         "aiStatus": "complete",
-        "translationRu": "обращаться (к кому-то)",
-        "synonym": "kierować się (do kogoś)",
-        "example": "Zwracam się do Pana z prośbą.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "poped",
-        "polish": "popęd",
-        "aiStatus": "complete",
-        "translationRu": "влечение, инстинкт, побуждение",
-        "synonym": "instynkt",
-        "example": "Popęd płciowy jest naturalną potrzebą.",
-        "firstSeenAt": "2026-11-05"
-      },
-      {
-        "id": "ujawnic",
-        "polish": "ujawnić",
-        "aiStatus": "complete",
-        "synonym": "wykryć",
-        "translationRu": "раскрыть, обнаружить",
-        "example": "Policja ujawniła nowe fakty.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "grupa-docelowa",
-        "polish": "grupa docelowa",
-        "aiStatus": "complete",
-        "translationRu": "целевая группа",
-        "synonym": "adresaci",
-        "example": "Młodzież jest naszą grupą docelową.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "dobre-wyniki",
-        "polish": "dobre wyniki",
-        "aiStatus": "complete",
-        "translationRu": "хорошие результаты",
-        "synonym": "dobre rezultaty",
-        "example": "Uczniowie osiągnęli dobre wyniki na egzaminie.",
+        "synonym": "lepiej",
+        "translationRu": "более, больше (сравнительная степень)",
+        "example": "To jest bardziej skomplikowane, niż myślałem.",
         "firstSeenAt": "2026-08-22"
       },
       {
-        "id": "przytulnie",
-        "polish": "przytulnie",
+        "id": "dojazd-2",
+        "polish": "dojazd",
         "aiStatus": "complete",
-        "translationRu": "уютно",
-        "synonym": "swojsko",
-        "example": "W tym pokoju jest przytulnie.",
+        "translationRu": "подъезд, доступ (транспортом)",
+        "synonym": "dotarcie",
+        "example": "Dojazd do centrum zajmuje pół godziny.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "rozrozniania",
-        "polish": "rozróżniania",
+        "id": "udowodnic-udowadniac",
+        "polish": "udowodnić/ udowadniać",
         "aiStatus": "complete",
-        "translationRu": "различения (р.п. от rozróżnianie)",
-        "synonym": "odróżniania",
-        "example": "Uczymy się rozróżniania dobra i zła.",
-        "firstSeenAt": "2026-09-21"
+        "translationRu": "доказать / доказывать",
+        "synonym": "wykazać",
+        "example": "Musisz to udowodnić w sądzie.",
+        "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "oprawca",
-        "polish": "oprawca",
+        "id": "glusza",
+        "polish": "głusza",
         "aiStatus": "complete",
-        "translationRu": "мучитель, истязатель",
-        "synonym": "kat",
-        "example": "Ofiara rozpoznała swojego oprawcę.",
+        "translationRu": "глушь",
+        "synonym": "pustkowie",
+        "example": "Ich dom stoi na zupełnej głuszy.",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "umierac-umrzec",
+        "polish": "umierać - umrzeć",
+        "aiStatus": "complete",
+        "translationRu": "умирать - умереть",
+        "example": "Rośliny umierają bez wody.",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "klimat",
+        "polish": "klimat",
+        "aiStatus": "complete",
+        "translationRu": "климат; атмосфера",
+        "example": "Klimat w Polsce jest umiarkowany.",
+        "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "przy-ladzie",
+        "polish": "przy ladzie",
+        "aiStatus": "complete",
+        "translationRu": "у прилавка (опечатка от lada)",
+        "synonym": "przy kontuarze",
+        "example": "Stałem przy ladzie i czekałem na kawę.",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "przekonanie-2",
+        "polish": "przekonanie",
+        "aiStatus": "complete",
+        "translationRu": "убеждение",
+        "synonym": "pogląd",
+        "example": "Mam głębokie przekonanie, że to jest słuszne.",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "wiekszosc",
-        "polish": "większość",
+        "id": "wspanialy",
+        "polish": "wspaniały",
         "aiStatus": "complete",
-        "translationRu": "большинство",
-        "synonym": "przeważająca część",
-        "example": "Większość Polaków lubi pierogi.",
+        "synonym": "\"mega\" dobry",
+        "example": "Jest pani wspaniałą kucharką",
+        "translationRu": "великолепный, замечательный",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "wtracic-sie",
-        "polish": "wtrącić się",
-        "aiStatus": "complete",
-        "synonym": "brać udział",
-        "example": "Do rozmowy wtrąciła się Beata",
-        "translationRu": "вмешаться (в разговор)",
+        "id": "walizka-ona",
+        "polish": "walizka - ona",
+        "aiStatus": "partial",
+        "translationRu": "чемодан (она, грам. род)",
+        "example": "Walizka była tak ciężka, że ledwo ją uniosłem.",
         "firstSeenAt": "2026-05-02"
       }
     ],
