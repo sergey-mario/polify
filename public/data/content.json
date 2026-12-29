@@ -1,93 +1,93 @@
 {
-  "generatedAt": "2026-12-28T12:46:15.976Z",
+  "generatedAt": "2026-12-29T11:58:34.922Z",
   "dailyPractice": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "words": [
       {
-        "id": "bardziej",
-        "polish": "bardziej",
+        "id": "doprowadzic",
+        "polish": "doprowadzić",
         "aiStatus": "complete",
-        "synonym": "lepiej",
-        "translationRu": "более, больше (сравнительная степень)",
-        "example": "To jest bardziej skomplikowane, niż myślałem.",
-        "firstSeenAt": "2026-08-22"
-      },
-      {
-        "id": "dojazd-2",
-        "polish": "dojazd",
-        "aiStatus": "complete",
-        "translationRu": "подъезд, доступ (транспортом)",
-        "synonym": "dotarcie",
-        "example": "Dojazd do centrum zajmuje pół godziny.",
+        "translationRu": "довести, привести",
+        "synonym": "spowodować",
+        "example": "To doprowadziło do konfliktu.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "udowodnic-udowadniac",
-        "polish": "udowodnić/ udowadniać",
+        "id": "mgla",
+        "polish": "mgła",
         "aiStatus": "complete",
-        "translationRu": "доказать / доказывать",
-        "synonym": "wykazać",
-        "example": "Musisz to udowodnić w sądzie.",
+        "translationRu": "туман",
+        "synonym": "zamglenie",
+        "example": "Rano była gęsta mgła.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "glusza",
-        "polish": "głusza",
+        "id": "dotykac-sie",
+        "polish": "dotykać się",
         "aiStatus": "complete",
-        "translationRu": "глушь",
-        "synonym": "pustkowie",
-        "example": "Ich dom stoi na zupełnej głuszy.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "umierac-umrzec",
-        "polish": "umierać - umrzeć",
-        "aiStatus": "complete",
-        "translationRu": "умирать - умереть",
-        "example": "Rośliny umierają bez wody.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "klimat",
-        "polish": "klimat",
-        "aiStatus": "complete",
-        "translationRu": "климат; атмосфера",
-        "example": "Klimat w Polsce jest umiarkowany.",
-        "firstSeenAt": "2026-08-22"
-      },
-      {
-        "id": "przy-ladzie",
-        "polish": "przy ladzie",
-        "aiStatus": "complete",
-        "translationRu": "у прилавка (опечатка от lada)",
-        "synonym": "przy kontuarze",
-        "example": "Stałem przy ladzie i czekałem na kawę.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "przekonanie-2",
-        "polish": "przekonanie",
-        "aiStatus": "complete",
-        "translationRu": "убеждение",
-        "synonym": "pogląd",
-        "example": "Mam głębokie przekonanie, że to jest słuszne.",
+        "translationRu": "касаться (друг друга)",
+        "example": "Zakochani często dotykają się delikatnie.",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "wspanialy",
-        "polish": "wspaniały",
-        "aiStatus": "complete",
-        "synonym": "\"mega\" dobry",
-        "example": "Jest pani wspaniałą kucharką",
-        "translationRu": "великолепный, замечательный",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "walizka-ona",
-        "polish": "walizka - ona",
+        "id": "pierwszej-potrzeby",
+        "polish": "pierwszej potrzeby",
         "aiStatus": "partial",
-        "translationRu": "чемодан (она, грам. род)",
-        "example": "Walizka była tak ciężka, że ledwo ją uniosłem.",
+        "translationRu": "первой необходимости",
+        "synonym": "podstawowej potrzeby",
+        "example": "To są towary pierwszej potrzeby.",
+        "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "pekac-z-dumy",
+        "polish": "Pękać z dumy",
+        "aiStatus": "complete",
+        "translationRu": "лопаться от гордости (идиома)",
+        "example": "Rodzice pękali z dumy, gdy syn odebrał dyplom.",
+        "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "pineska",
+        "polish": "pineska",
+        "aiStatus": "complete",
+        "translationRu": "канцелярская кнопка",
+        "synonym": "pinezka",
+        "example": "Przypiąłem kartkę pineską do tablicy.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "otylosc",
+        "polish": "otyłość",
+        "aiStatus": "complete",
+        "translationRu": "ожирение",
+        "synonym": "nadwaga",
+        "example": "Otyłość jest coraz większym problemem zdrowotnym.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "sa-rozni-autorzy-i-autorki",
+        "polish": "są różni autorzy i autorki",
+        "aiStatus": "complete",
+        "translationRu": "есть разные авторы и авторши (мужского и женского рода)",
+        "example": "W tej antologii są różni autorzy i autorki.",
+        "firstSeenAt": "2026-09-09"
+      },
+      {
+        "id": "wyrarzenie",
+        "polish": "wyrarzenie",
+        "aiStatus": "complete",
+        "translationRu": "выражение (опечатка от wyrażenie)",
+        "synonym": "zwrot",
+        "example": "To dziwne wyrażenie w języku polskim.",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "niektorze",
+        "polish": "niektórze",
+        "aiStatus": "partial",
+        "translationRu": "некоторые (опечатка/нестанд.)",
+        "synonym": "niektórzy",
+        "example": "Niektórzy ludzie wolą pracować rano.",
         "firstSeenAt": "2026-05-02"
       }
     ],
