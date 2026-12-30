@@ -1,94 +1,95 @@
 {
-  "generatedAt": "2026-12-29T11:58:34.922Z",
+  "generatedAt": "2026-12-30T11:31:05.017Z",
   "dailyPractice": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "words": [
       {
-        "id": "doprowadzic",
-        "polish": "doprowadzić",
+        "id": "wygodne",
+        "polish": "wygodne",
         "aiStatus": "complete",
-        "translationRu": "довести, привести",
-        "synonym": "spowodować",
-        "example": "To doprowadziło do konfliktu.",
+        "translationRu": "удобные",
+        "synonym": "komfortowe",
+        "example": "Te buty są bardzo wygodne.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "mgla",
-        "polish": "mgła",
-        "aiStatus": "complete",
-        "translationRu": "туман",
-        "synonym": "zamglenie",
-        "example": "Rano była gęsta mgła.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "dotykac-sie",
-        "polish": "dotykać się",
-        "aiStatus": "complete",
-        "translationRu": "касаться (друг друга)",
-        "example": "Zakochani często dotykają się delikatnie.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "pierwszej-potrzeby",
-        "polish": "pierwszej potrzeby",
+        "id": "program-on",
+        "polish": "program - on",
         "aiStatus": "partial",
-        "translationRu": "первой необходимости",
-        "synonym": "podstawowej potrzeby",
-        "example": "To są towary pierwszej potrzeby.",
+        "translationRu": "программа — он (грамматическая пометка: мужской род слова 'program')",
+        "example": "Ten program jest bardzo popularny.",
         "firstSeenAt": "2026-08-22"
       },
       {
-        "id": "pekac-z-dumy",
-        "polish": "Pękać z dumy",
+        "id": "sztucce",
+        "polish": "sztućce",
         "aiStatus": "complete",
-        "translationRu": "лопаться от гордости (идиома)",
-        "example": "Rodzice pękali z dumy, gdy syn odebrał dyplom.",
+        "translationRu": "столовые приборы",
+        "synonym": "przybory stołowe",
+        "example": "Proszę podać mi sztućce.",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "minelo",
+        "polish": "mineło",
+        "aiStatus": "complete",
+        "translationRu": "прошло (опечатка от minęło)",
+        "synonym": "upłynęło",
+        "example": "Minęło już pięć lat od naszego ślubu.",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "sposob-sposoby",
+        "polish": "sposób - sposoby",
+        "aiStatus": "complete",
+        "synonym": "samochód - samochdy",
+        "translationRu": "способ - способы",
+        "example": "Są różne sposoby na rozwiązanie tego problemu.",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "zabrac",
+        "polish": "zabrać",
+        "aiStatus": "complete",
+        "translationRu": "забрать, взять с собой",
+        "synonym": "wziąć",
+        "example": "Muszę zabrać parasol, bo pada deszcz.",
         "firstSeenAt": "2026-08-22"
       },
       {
-        "id": "pineska",
-        "polish": "pineska",
+        "id": "co-zobaczyc-zwiedzic",
+        "polish": "co zobaczyć/ zwiedzić",
         "aiStatus": "complete",
-        "translationRu": "канцелярская кнопка",
-        "synonym": "pinezka",
-        "example": "Przypiąłem kartkę pineską do tablicy.",
+        "translationRu": "что посмотреть / посетить",
+        "synonym": "co obejrzeć",
+        "example": "Podpowiedz mi, co zobaczyć w tym mieście.",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "otylosc",
-        "polish": "otyłość",
+        "id": "w-koszyku",
+        "polish": "w koszyku",
         "aiStatus": "complete",
-        "translationRu": "ожирение",
-        "synonym": "nadwaga",
-        "example": "Otyłość jest coraz większym problemem zdrowotnym.",
+        "translationRu": "в корзине (продуктовой)",
+        "synonym": "w koszu",
+        "example": "W koszyku miała świeże warzywa.",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "sa-rozni-autorzy-i-autorki",
-        "polish": "są różni autorzy i autorki",
+        "id": "zwierzchnik",
+        "polish": "zwierzchnik",
         "aiStatus": "complete",
-        "translationRu": "есть разные авторы и авторши (мужского и женского рода)",
-        "example": "W tej antologii są różni autorzy i autorki.",
+        "translationRu": "начальник, руководитель",
+        "synonym": "przełożony",
+        "example": "Mój zwierzchnik pochwalił mnie za dobrze wykonaną pracę.",
         "firstSeenAt": "2026-09-09"
       },
       {
-        "id": "wyrarzenie",
-        "polish": "wyrarzenie",
+        "id": "4-zlote",
+        "polish": "4 złote",
         "aiStatus": "complete",
-        "translationRu": "выражение (опечатка от wyrażenie)",
-        "synonym": "zwrot",
-        "example": "To dziwne wyrażenie w języku polskim.",
+        "translationRu": "4 злотых",
+        "example": "To kosztuje 4 złote.",
         "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "niektorze",
-        "polish": "niektórze",
-        "aiStatus": "partial",
-        "translationRu": "некоторые (опечатка/нестанд.)",
-        "synonym": "niektórzy",
-        "example": "Niektórzy ludzie wolą pracować rano.",
-        "firstSeenAt": "2026-05-02"
       }
     ],
     "grammarRule": {
