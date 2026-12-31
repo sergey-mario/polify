@@ -1,95 +1,93 @@
 {
-  "generatedAt": "2026-12-30T11:31:05.017Z",
+  "generatedAt": "2026-12-31T11:53:55.946Z",
   "dailyPractice": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "words": [
       {
-        "id": "wygodne",
-        "polish": "wygodne",
-        "aiStatus": "complete",
-        "translationRu": "удобные",
-        "synonym": "komfortowe",
-        "example": "Te buty są bardzo wygodne.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "program-on",
-        "polish": "program - on",
+        "id": "wszystkie-slowa-nie-wszyscy-slowy",
+        "polish": "wszystkie słowa - nie ,,wszyscy słowy''",
         "aiStatus": "partial",
-        "translationRu": "программа — он (грамматическая пометка: мужской род слова 'program')",
-        "example": "Ten program jest bardzo popularny.",
-        "firstSeenAt": "2026-08-22"
-      },
-      {
-        "id": "sztucce",
-        "polish": "sztućce",
-        "aiStatus": "complete",
-        "translationRu": "столовые приборы",
-        "synonym": "przybory stołowe",
-        "example": "Proszę podać mi sztućce.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "minelo",
-        "polish": "mineło",
-        "aiStatus": "complete",
-        "translationRu": "прошло (опечатка от minęło)",
-        "synonym": "upłynęło",
-        "example": "Minęło już pięć lat od naszego ślubu.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "sposob-sposoby",
-        "polish": "sposób - sposoby",
-        "aiStatus": "complete",
-        "synonym": "samochód - samochdy",
-        "translationRu": "способ - способы",
-        "example": "Są różne sposoby na rozwiązanie tego problemu.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "zabrac",
-        "polish": "zabrać",
-        "aiStatus": "complete",
-        "translationRu": "забрать, взять с собой",
-        "synonym": "wziąć",
-        "example": "Muszę zabrać parasol, bo pada deszcz.",
-        "firstSeenAt": "2026-08-22"
-      },
-      {
-        "id": "co-zobaczyc-zwiedzic",
-        "polish": "co zobaczyć/ zwiedzić",
-        "aiStatus": "complete",
-        "translationRu": "что посмотреть / посетить",
-        "synonym": "co obejrzeć",
-        "example": "Podpowiedz mi, co zobaczyć w tym mieście.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "w-koszyku",
-        "polish": "w koszyku",
-        "aiStatus": "complete",
-        "translationRu": "в корзине (продуктовой)",
-        "synonym": "w koszu",
-        "example": "W koszyku miała świeże warzywa.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "zwierzchnik",
-        "polish": "zwierzchnik",
-        "aiStatus": "complete",
-        "translationRu": "начальник, руководитель",
-        "synonym": "przełożony",
-        "example": "Mój zwierzchnik pochwalił mnie za dobrze wykonaną pracę.",
+        "translationRu": "все слова (не «wszyscy słowy» — ошибка согласования)",
+        "example": "Wszystkie słowa w tym tekście są proste.",
         "firstSeenAt": "2026-09-09"
       },
       {
-        "id": "4-zlote",
-        "polish": "4 złote",
+        "id": "pozegnac-sie",
+        "polish": "pożegnać się",
         "aiStatus": "complete",
-        "translationRu": "4 злотых",
-        "example": "To kosztuje 4 złote.",
+        "translationRu": "попрощаться",
+        "synonym": "rozstać się",
+        "example": "Musieliśmy pożegnać się na dworcu.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "worek",
+        "polish": "worek",
+        "aiStatus": "complete",
+        "translationRu": "мешок",
+        "example": "Kupiłem worek ziemniaków.",
+        "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "im-tym",
+        "polish": "im//tym",
+        "aiStatus": "partial",
+        "translationRu": "чем ... тем (конструкция im ... tym)",
+        "example": "Im więcej czytasz, tym więcej wiesz.",
         "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "wplywac",
+        "polish": "wpływać",
+        "aiStatus": "complete",
+        "translationRu": "влиять, воздействовать",
+        "synonym": "oddziaływać",
+        "example": "Pogoda wpływa na nastrój.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "wywierac-wplyw",
+        "polish": "wywierać wpływ",
+        "aiStatus": "complete",
+        "synonym": "dawać wynik/ oddziaływać",
+        "translationRu": "оказывать влияние",
+        "example": "Rodzice wywierają duży wpływ na dzieci.",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "wypowiedziec",
+        "polish": "wypowiedzieć",
+        "aiStatus": "complete",
+        "synonym": "rozwiązaċ",
+        "example": "wypowiedzieć umowę",
+        "translationRu": "высказать; расторгнуть (договор)",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "uwielbiac",
+        "polish": "uwielbiać",
+        "aiStatus": "complete",
+        "synonym": "bardzo lubić",
+        "example": "Większość uwielbiała jej świeży, dynamiczny styl",
+        "translationRu": "обожать",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "tlumaczyc",
+        "polish": "tłumaczyć",
+        "aiStatus": "complete",
+        "translationRu": "переводить; объяснять",
+        "synonym": "wyjaśniać",
+        "example": "Tłumaczę książkę z angielskiego na polski.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "dwa-rozne-wyznania-nie-dwa-roznych-wyznania",
+        "polish": "dwa różne wyznania - nie ,,dwa różnych wyznania''",
+        "aiStatus": "partial",
+        "translationRu": "два разных вероисповедания (не «dwa różnych wyznania» — ошибка согласования числительного)",
+        "example": "Rodzice mają dwa różne wyznania.",
+        "firstSeenAt": "2026-09-09"
       }
     ],
     "grammarRule": {
