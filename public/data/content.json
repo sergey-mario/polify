@@ -1,93 +1,96 @@
 {
-  "generatedAt": "2026-12-31T11:53:55.946Z",
+  "generatedAt": "2027-01-01T12:07:26.308Z",
   "dailyPractice": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "words": [
       {
-        "id": "wszystkie-slowa-nie-wszyscy-slowy",
-        "polish": "wszystkie słowa - nie ,,wszyscy słowy''",
+        "id": "organizm-2",
+        "polish": "orgAnizm",
         "aiStatus": "partial",
-        "translationRu": "все слова (не «wszyscy słowy» — ошибка согласования)",
-        "example": "Wszystkie słowa w tym tekście są proste.",
-        "firstSeenAt": "2026-09-09"
-      },
-      {
-        "id": "pozegnac-sie",
-        "polish": "pożegnać się",
-        "aiStatus": "complete",
-        "translationRu": "попрощаться",
-        "synonym": "rozstać się",
-        "example": "Musieliśmy pożegnać się na dworcu.",
+        "translationRu": "организм (опечатка регистра)",
+        "synonym": "ciało",
+        "example": "Regularny sport wzmacnia organizm.",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "worek",
-        "polish": "worek",
+        "id": "na-ile",
+        "polish": "na ile",
         "aiStatus": "complete",
-        "translationRu": "мешок",
-        "example": "Kupiłem worek ziemniaków.",
+        "translationRu": "насколько",
+        "synonym": "w jakim stopniu",
+        "example": "Nie wiem, na ile to jest prawda.",
         "firstSeenAt": "2026-08-22"
       },
       {
-        "id": "im-tym",
-        "polish": "im//tym",
+        "id": "troche-zimno-jak",
+        "polish": "trochę zimno - jak",
         "aiStatus": "partial",
-        "translationRu": "чем ... тем (конструкция im ... tym)",
-        "example": "Im więcej czytasz, tym więcej wiesz.",
+        "translationRu": "немного холодно - как (обрывок фразы)",
+        "example": "Jest trochę zimno, jak na czerwiec.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "wplywac",
-        "polish": "wpływać",
+        "id": "stolik-kawowy-nie-dla-kawy",
+        "polish": "stolik kawowy (nie dla kawy)",
         "aiStatus": "complete",
-        "translationRu": "влиять, воздействовать",
-        "synonym": "oddziaływać",
-        "example": "Pogoda wpływa na nastrój.",
+        "translationRu": "кофейный/журнальный столик (не 'столик для кофе' — это устойчивое название вида мебели)",
+        "synonym": "ława",
+        "example": "W salonie stoi niski stolik kawowy.",
+        "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "zdala-sobie-sprawe-ze",
+        "polish": "zdała sobie sprawę (że …)",
+        "aiStatus": "complete",
+        "synonym": "zorientować się\nzrozumieć\nskapnąć się (разговорное) - допереть",
+        "example": "Nagle zdałem sobie sprawę, że nie mam telefonu",
+        "translationRu": "осознала (что …)",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "wywierac-wplyw",
-        "polish": "wywierać wpływ",
+        "id": "znani",
+        "polish": "znani",
         "aiStatus": "complete",
-        "synonym": "dawać wynik/ oddziaływać",
-        "translationRu": "оказывать влияние",
-        "example": "Rodzice wywierają duży wpływ na dzieci.",
+        "translationRu": "известные",
+        "synonym": "sławni",
+        "example": "To są znani aktorzy.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "wypowiedziec",
-        "polish": "wypowiedzieć",
+        "id": "chcialbym",
+        "polish": "chciałbym",
         "aiStatus": "complete",
-        "synonym": "rozwiązaċ",
-        "example": "wypowiedzieć umowę",
-        "translationRu": "высказать; расторгнуть (договор)",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "uwielbiac",
-        "polish": "uwielbiać",
-        "aiStatus": "complete",
-        "synonym": "bardzo lubić",
-        "example": "Większość uwielbiała jej świeży, dynamiczny styl",
-        "translationRu": "обожать",
+        "translationRu": "я хотел бы",
+        "synonym": "miałbym ochotę",
+        "example": "Chciałbym kawę, proszę.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "tlumaczyc",
-        "polish": "tłumaczyć",
+        "id": "nie-wypada",
+        "polish": "nie wypada",
         "aiStatus": "complete",
-        "translationRu": "переводить; объяснять",
-        "synonym": "wyjaśniać",
-        "example": "Tłumaczę książkę z angielskiego na polski.",
-        "firstSeenAt": "2026-05-02"
-      },
-      {
-        "id": "dwa-rozne-wyznania-nie-dwa-roznych-wyznania",
-        "polish": "dwa różne wyznania - nie ,,dwa różnych wyznania''",
-        "aiStatus": "partial",
-        "translationRu": "два разных вероисповедания (не «dwa różnych wyznania» — ошибка согласования числительного)",
-        "example": "Rodzice mają dwa różne wyznania.",
+        "translationRu": "неприлично, не подобает",
+        "synonym": "nie uchodzi",
+        "example": "Nie wypada mówić o pieniądzach przy stole.",
         "firstSeenAt": "2026-09-09"
+      },
+      {
+        "id": "walczyc-2",
+        "polish": "walczyć",
+        "aiStatus": "complete",
+        "translationRu": "бороться",
+        "synonym": "bić się",
+        "example": "Walczył o swoje prawa.",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "wloczega",
+        "polish": "włóczęga",
+        "aiStatus": "complete",
+        "translationRu": "бродяга, скиталец",
+        "synonym": "bezdomny",
+        "example": "Na stacji siedział samotny włóczęga.",
+        "firstSeenAt": "2026-08-22"
       }
     ],
     "grammarRule": {
