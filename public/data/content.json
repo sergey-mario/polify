@@ -1,96 +1,97 @@
 {
-  "generatedAt": "2027-01-01T12:07:26.308Z",
+  "generatedAt": "2027-01-02T11:03:45.239Z",
   "dailyPractice": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "words": [
       {
-        "id": "organizm-2",
-        "polish": "orgAnizm",
-        "aiStatus": "partial",
-        "translationRu": "организм (опечатка регистра)",
-        "synonym": "ciało",
-        "example": "Regularny sport wzmacnia organizm.",
+        "id": "co-roku",
+        "polish": "co roku",
+        "aiStatus": "complete",
+        "translationRu": "каждый год",
+        "synonym": "corocznie",
+        "example": "Co roku jeździmy nad morze.",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "na-ile",
-        "polish": "na ile",
+        "id": "tansze-tanio-tanie",
+        "polish": "tańsze/ tanio/ tanie",
         "aiStatus": "complete",
-        "translationRu": "насколько",
-        "synonym": "w jakim stopniu",
-        "example": "Nie wiem, na ile to jest prawda.",
-        "firstSeenAt": "2026-08-22"
-      },
-      {
-        "id": "troche-zimno-jak",
-        "polish": "trochę zimno - jak",
-        "aiStatus": "partial",
-        "translationRu": "немного холодно - как (обрывок фразы)",
-        "example": "Jest trochę zimno, jak na czerwiec.",
+        "translationRu": "дешевле / дёшево / дешёвые",
+        "synonym": "niedrogie",
+        "example": "Te bilety są tańsze niż wczoraj.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "stolik-kawowy-nie-dla-kawy",
-        "polish": "stolik kawowy (nie dla kawy)",
+        "id": "udawac",
+        "polish": "udawać",
         "aiStatus": "complete",
-        "translationRu": "кофейный/журнальный столик (не 'столик для кофе' — это устойчивое название вида мебели)",
-        "synonym": "ława",
-        "example": "W salonie stoi niski stolik kawowy.",
-        "firstSeenAt": "2026-08-22"
-      },
-      {
-        "id": "zdala-sobie-sprawe-ze",
-        "polish": "zdała sobie sprawę (że …)",
-        "aiStatus": "complete",
-        "synonym": "zorientować się\nzrozumieć\nskapnąć się (разговорное) - допереть",
-        "example": "Nagle zdałem sobie sprawę, że nie mam telefonu",
-        "translationRu": "осознала (что …)",
+        "synonym": "symulować",
+        "example": "Darek udawał, że nic nie rozumie",
+        "translationRu": "притворяться",
         "firstSeenAt": "2026-05-02"
       },
       {
-        "id": "znani",
-        "polish": "znani",
+        "id": "na-pierwszy-rzut-oka",
+        "polish": "na pierwszy rzut oka",
         "aiStatus": "complete",
-        "translationRu": "известные",
-        "synonym": "sławni",
-        "example": "To są znani aktorzy.",
+        "translationRu": "на первый взгляд",
+        "synonym": "na pierwszy widok",
+        "example": "Na pierwszy rzut oka wszystko wygląda dobrze.",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "chcialbym",
-        "polish": "chciałbym",
+        "id": "mrowisko",
+        "polish": "mrowisko",
         "aiStatus": "complete",
-        "translationRu": "я хотел бы",
-        "synonym": "miałbym ochotę",
-        "example": "Chciałbym kawę, proszę.",
+        "synonym": "mieszkanie mrówek",
+        "translationRu": "муравейник",
+        "example": "W lesie natknęliśmy się na duże mrowisko.",
+        "firstSeenAt": "2026-08-22"
+      },
+      {
+        "id": "wyjac",
+        "polish": "wyjąć",
+        "aiStatus": "complete",
+        "synonym": "wyciągnąć",
+        "example": "Wyjęła klucze z torebki",
+        "translationRu": "вынуть, достать",
         "firstSeenAt": "2026-07-17"
       },
       {
-        "id": "nie-wypada",
-        "polish": "nie wypada",
+        "id": "postrzegac",
+        "polish": "postrzegać",
         "aiStatus": "complete",
-        "translationRu": "неприлично, не подобает",
-        "synonym": "nie uchodzi",
-        "example": "Nie wypada mówić o pieniądzach przy stole.",
+        "translationRu": "воспринимать",
+        "synonym": "widzieć",
+        "example": "Ludzie postrzegają go jako lidera.",
+        "firstSeenAt": "2026-07-17"
+      },
+      {
+        "id": "sprawny",
+        "polish": "sprawny",
+        "aiStatus": "complete",
+        "translationRu": "исправный; ловкий, проворный",
+        "synonym": "działający",
+        "example": "Mój samochód jest jeszcze sprawny.",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "narzedzie-2",
+        "polish": "narzędzie",
+        "aiStatus": "complete",
+        "synonym": "sprzęt",
+        "example": "Mieć szopę z narzędziami za domem",
+        "translationRu": "инструмент",
+        "firstSeenAt": "2026-05-02"
+      },
+      {
+        "id": "zakasowac",
+        "polish": "zakasować",
+        "aiStatus": "complete",
+        "translationRu": "превзойти, затмить (кого-то)",
+        "synonym": "przewyższyć",
+        "example": "Młody zawodnik zakasował wszystkich rywali.",
         "firstSeenAt": "2026-09-09"
-      },
-      {
-        "id": "walczyc-2",
-        "polish": "walczyć",
-        "aiStatus": "complete",
-        "translationRu": "бороться",
-        "synonym": "bić się",
-        "example": "Walczył o swoje prawa.",
-        "firstSeenAt": "2026-07-17"
-      },
-      {
-        "id": "wloczega",
-        "polish": "włóczęga",
-        "aiStatus": "complete",
-        "translationRu": "бродяга, скиталец",
-        "synonym": "bezdomny",
-        "example": "Na stacji siedział samotny włóczęga.",
-        "firstSeenAt": "2026-08-22"
       }
     ],
     "grammarRule": {
